@@ -1,0 +1,41 @@
+# Pipeline configuration. Paths are relative to the repository root.
+paths:
+  raw_dir: data/raw
+  reference_dir: data/reference
+  market_aliases: data/reference/market_aliases.csv
+  commodity_reference: data/reference/commodity_reference.csv
+  grade_reference: data/reference/grade_reference.csv
+  results_dir: results
+  logs_dir: logs
+  export_dir: exports/powerbi
+
+source:
+  file_glob: "*.csv"
+  date_format: "%d/%m/%Y"
+  expected_columns:
+    - Arrival_Date
+    - Commodity
+    - Commodity_Code
+    - District
+    - Grade
+    - Market
+    - Max_Price
+    - Min_Price
+    - Modal_Price
+    - State
+    - Variety
+
+cleaning:
+  # Value used when an optional categorical attribute is blank.
+  unknown_label: Unknown
+  # Earliest plausible arrival date; anything earlier is quarantined as invalid.
+  min_valid_date: "2000-01-01"
+
+quality:
+  # Row-count change between consecutive monthly totals that triggers a warning.
+  monthly_rowcount_change_warn_pct: 50
+  # A market-day gap (in days) longer than this is reported as a reporting gap.
+  reporting_gap_days: 14
+  # Ratio to the commodity median beyond which a modal price is flagged as a scale outlier
+  # (suspected unit inconsistency). Flagged only; never deleted.
+  scale_outlier_ratio: 20

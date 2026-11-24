@@ -1,0 +1,10 @@
+grade_name,grade_description,grade_type
+FAQ,Fair Average Quality,Quality
+Large,Size grade: large,Size
+Local,Local / ungraded produce,Local
+Medium,Size grade: medium,Size
+Non-FAQ,Below Fair Average Quality,Quality
+Ref grade-1,Reference grade 1,Reference
+Ref grade-2,Reference grade 2,Reference
+Small,Size grade: small,Size
+Unknown,Grade not reported,Unknown
