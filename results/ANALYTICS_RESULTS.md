@@ -2,7 +2,7 @@
 
 > **NEEDS HUMAN VERIFICATION.** These results were generated automatically by `scripts/run_analytics.py` and have not been checked by a person. All prices are unweighted averages of market price reports (not transaction-weighted).
 
-Generated 2026-11-24 13:43. Full results: `results/analytics/*.csv`.
+Generated 2026-11-24 13:57. Full results: `results/analytics/*.csv`.
 
 ## Q01 Monthly average modal price for the 10 most-reported Rs/quintal commodities.
 
@@ -25,7 +25,7 @@ File: `sql/analytics/q01_monthly_avg_commodity_prices.sql` · rows: 220 · runti
 
 ## Q02 State-wise comparison: average modal price per state for commodities reported in BOTH
 
-File: `sql/analytics/q02_state_price_comparison.sql` · rows: 49 · runtime: 82 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q02_state_price_comparison.sql` · rows: 49 · runtime: 94 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | karnataka_avg_modal | maharashtra_avg_modal | karnataka_obs | maharashtra_obs | karnataka_vs_maharashtra_pct |
 |---|---|---|---|---|---|---|
@@ -44,7 +44,7 @@ File: `sql/analytics/q02_state_price_comparison.sql` · rows: 49 · runtime: 82 
 
 ## Q03 Market-wise variation for Onion: each market's average modal price, its deviation from
 
-File: `sql/analytics/q03_market_price_variation.sql` · rows: 40 · runtime: 14 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q03_market_price_variation.sql` · rows: 40 · runtime: 5 ms · status: NEEDS HUMAN VERIFICATION
 
 | market_name | district | state | n_obs | avg_modal_price | within_market_cv_pct | cross_market_mean | deviation_from_mean_pct | price_rank |
 |---|---|---|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ File: `sql/analytics/q03_market_price_variation.sql` · rows: 40 · runtime: 14 
 
 ## Q04 Price trend for key vegetables (Onion, Tomato, Potato): monthly mean and a 3-month
 
-File: `sql/analytics/q04_commodity_price_trend.sql` · rows: 66 · runtime: 15 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q04_commodity_price_trend.sql` · rows: 66 · runtime: 13 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | year_month | n_markets | avg_modal_price | moving_avg_3m | months_in_window |
 |---|---|---|---|---|---|---|
@@ -82,7 +82,7 @@ File: `sql/analytics/q04_commodity_price_trend.sql` · rows: 66 · runtime: 15 m
 
 ## Q05 Highest and lowest reported prices per commodity with market and date
 
-File: `sql/analytics/q05_highest_lowest_prices.sql` · rows: 20 · runtime: 151 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q05_highest_lowest_prices.sql` · rows: 20 · runtime: 128 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | highest_max_price | highest_market | highest_date | lowest_min_price | lowest_market | lowest_date |
 |---|---|---|---|---|---|---|---|
@@ -101,7 +101,7 @@ File: `sql/analytics/q05_highest_lowest_prices.sql` · rows: 20 · runtime: 151 
 
 ## Q06 Cross-market price dispersion: the 15 commodity-months with the highest coefficient of
 
-File: `sql/analytics/q06_price_dispersion.sql` · rows: 15 · runtime: 82 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q06_price_dispersion.sql` · rows: 15 · runtime: 71 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | year_month | n_markets | mean_of_market_means | stddev_across_markets | cv_across_markets_pct | lowest_market_mean | highest_market_mean | max_min_ratio |
 |---|---|---|---|---|---|---|---|---|---|
@@ -120,7 +120,7 @@ File: `sql/analytics/q06_price_dispersion.sql` · rows: 15 · runtime: 82 ms · 
 
 ## Q07 Largest month-over-month changes in the latest month of data (commodities reported in
 
-File: `sql/analytics/q07_month_over_month_changes.sql` · rows: 20 · runtime: 91 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q07_month_over_month_changes.sql` · rows: 20 · runtime: 111 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | year_month | n_markets | prev_avg_modal_price | avg_modal_price | mom_change | mom_change_pct | direction |
 |---|---|---|---|---|---|---|---|---|
@@ -139,7 +139,7 @@ File: `sql/analytics/q07_month_over_month_changes.sql` · rows: 20 · runtime: 9
 
 ## Q08 Composition-adjusted ("like-for-like") month-over-month change versus the simple
 
-File: `sql/analytics/q08_like_for_like_mom.sql` · rows: 21 · runtime: 148 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q08_like_for_like_mom.sql` · rows: 21 · runtime: 144 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | year_month | markets_current_month | matched_markets | simple_mom_pct | like_for_like_mom_pct | composition_effect_pct_points |
 |---|---|---|---|---|---|---|
@@ -158,7 +158,7 @@ File: `sql/analytics/q08_like_for_like_mom.sql` · rows: 21 · runtime: 148 ms �
 
 ## Q09 Daily all-market Tomato price with 7-day and 30-day rolling averages for the last 60
 
-File: `sql/analytics/q09_rolling_averages.sql` · rows: 60 · runtime: 134 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q09_rolling_averages.sql` · rows: 60 · runtime: 151 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | full_date | n_markets | avg_modal_price | rolling_7d_avg | rolling_30d_avg | pct_vs_30d_avg |
 |---|---|---|---|---|---|---|---|
@@ -177,7 +177,7 @@ File: `sql/analytics/q09_rolling_averages.sql` · rows: 60 · runtime: 134 ms ·
 
 ## Q10 Seasonal pattern: calendar-month price index (100 = commodity's mean of monthly averages)
 
-File: `sql/analytics/q10_seasonal_patterns.sql` · rows: 8 · runtime: 29 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q10_seasonal_patterns.sql` · rows: 8 · runtime: 53 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | jan | feb | mar | apr | may | jun | jul | aug | sep | oct | nov | dec | min_years_per_month |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -211,7 +211,7 @@ File: `sql/analytics/q11_reporting_coverage.sql` · rows: 164 · runtime: 104 ms
 
 ## Q12 Longest reporting gaps (> 14 days without any report) per market.
 
-File: `sql/analytics/q12_reporting_gaps.sql` · rows: 73 · runtime: 21 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q12_reporting_gaps.sql` · rows: 73 · runtime: 20 ms · status: NEEDS HUMAN VERIFICATION
 
 | state | district | market_name | last_report_before_gap | first_report_after_gap | gap_days |
 |---|---|---|---|---|---|
@@ -230,7 +230,7 @@ File: `sql/analytics/q12_reporting_gaps.sql` · rows: 73 · runtime: 21 ms · st
 
 ## Q13 Within-report price spread (max - min) relative to the modal price, by commodity group
 
-File: `sql/analytics/q13_intraday_spread.sql` · rows: 11 · runtime: 66 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q13_intraday_spread.sql` · rows: 11 · runtime: 64 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_group | n_observations | n_commodities | avg_spread_pct_of_modal | median_spread_pct | pct_reports_with_zero_spread |
 |---|---|---|---|---|---|
@@ -248,7 +248,7 @@ File: `sql/analytics/q13_intraday_spread.sql` · rows: 11 · runtime: 66 ms · s
 
 ## Q14 Grade premium: FAQ versus Non-FAQ modal price where both grades were reported for the
 
-File: `sql/analytics/q14_grade_premium.sql` · rows: 6 · runtime: 20 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q14_grade_premium.sql` · rows: 6 · runtime: 26 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | matched_pairs | n_markets | avg_faq_modal | avg_non_faq_modal | avg_faq_premium_pct |
 |---|---|---|---|---|---|---|
@@ -261,7 +261,7 @@ File: `sql/analytics/q14_grade_premium.sql` · rows: 6 · runtime: 20 ms · stat
 
 ## Q15 Year-over-year comparison on the same calendar months present in both years
 
-File: `sql/analytics/q15_year_over_year.sql` · rows: 25 · runtime: 46 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q15_year_over_year.sql` · rows: 25 · runtime: 78 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | avg_modal_prev_year | avg_modal_latest_year | yoy_change_pct | n_observations |
 |---|---|---|---|---|---|
@@ -280,7 +280,7 @@ File: `sql/analytics/q15_year_over_year.sql` · rows: 25 · runtime: 46 ms · st
 
 ## Q16 Market reporting activity: observations, commodities and reporting days per market.
 
-File: `sql/analytics/q16_market_report_activity.sql` · rows: 73 · runtime: 110 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q16_market_report_activity.sql` · rows: 73 · runtime: 111 ms · status: NEEDS HUMAN VERIFICATION
 
 | state | district | market_name | raw_name_count | needs_review | n_observations | n_commodities | reporting_days | first_report | last_report | pct_of_state_reports | rank_in_state |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -299,7 +299,7 @@ File: `sql/analytics/q16_market_report_activity.sql` · rows: 73 · runtime: 110
 
 ## Q17 Day-to-day price volatility: standard deviation of daily log changes of the modal price
 
-File: `sql/analytics/q17_price_volatility.sql` · rows: 52 · runtime: 292 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q17_price_volatility.sql` · rows: 52 · runtime: 290 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | n_changes | n_markets | volatility_pct | mean_abs_change_pct |
 |---|---|---|---|---|---|

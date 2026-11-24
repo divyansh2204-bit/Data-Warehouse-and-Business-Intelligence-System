@@ -1,6 +1,6 @@
 """SYNTHETIC TEST DATA — for automated tests only. Not real Agmarknet observations.
 
-Small hand-designed files whose expected outcomes are known exactly. Each row carries a
+Small purpose-built files whose expected outcomes are derived in the comments. Each row carries a
 comment explaining its purpose. Places are fictional (state 'Testland', districts 'North'/'South').
 """
 from __future__ import annotations

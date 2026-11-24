@@ -1,8 +1,8 @@
 # Data quality report
 
-Generated 2026-11-24 13:43 by `scripts/run_quality.py`. Results are also stored in `audit.dq_run` / `audit.dq_result` (view `analytics.v_dq_latest_results`).
+Generated 2026-11-24 13:57 by `scripts/run_quality.py`. Results are also stored in `audit.dq_run` / `audit.dq_result` (view `analytics.v_dq_latest_results`).
 
-**Summary:** 51 pass · 6 warn · 0 fail (57 checks)
+**Summary:** 52 pass · 6 warn · 0 fail (58 checks)
 
 ## Warehouse snapshot
 
@@ -85,14 +85,15 @@ Generated 2026-11-24 13:43 by `scripts/run_quality.py`. Results are also stored 
 
 | status | check | description | observed | expected | details |
 |---|---|---|---|---|---|
-| PASS | `RC_FACT_DELTA_MATCHES_INSERTS` | Fact row count after the latest run = previous count + rows inserted by that run | 143,980 | 143980 | run 5: previous 0, inserted 143980, rebuild=True |
+| PASS | `RC_FACT_DELTA_MATCHES_INSERTS` | Fact row count after the latest run = previous count + rows inserted by that run | 143,980 | 143980 | run 2: previous 143980, inserted 0, rebuild=False |
+| PASS | `RC_FACT_NOT_DECREASED` | Fact row count did not decrease between runs | 0 | >= 0 |  |
 | PASS | `RC_MONTHLY_SWINGS` | Months whose observation count changed by more than 50% vs the previous month | 0 | 0 |  |
 
 ## Refresh consistency
 
 | status | check | description | observed | expected | details |
 |---|---|---|---|---|---|
-| PASS | `REF_LAST_RUN_OK` | The latest ETL run completed successfully |  | success / no_new_data | run 5: success at 2026-11-24 13:43:29.135626+05:30 |
+| PASS | `REF_LAST_RUN_OK` | The latest ETL run completed successfully |  | success / no_new_data | run 2: no_new_data at 2026-11-24 13:57:01.510014+05:30 |
 | PASS | `REF_FACT_RUNS_SUCCESSFUL` | All fact rows were written by runs that completed successfully | 0 | 0 |  |
 | PASS | `REF_MAX_DATE_MATCHES_SOURCE` | Latest fact date equals the latest valid date in the raw layer | 0 | 0 |  |
 | PASS | `REF_MARKET_DATES_CURRENT` | dim_market first/last report dates agree with the fact table | 0 | 0 |  |
@@ -105,7 +106,7 @@ Generated 2026-11-24 13:43 by `scripts/run_quality.py`. Results are also stored 
 |---|---|---|---|---|---|
 | WARN | `COV_REPORTING_GAPS` | Market reporting gaps longer than 14 days | 142 | 0 | see analytics.v_market_reporting_gaps |
 | WARN | `COV_EMPTY_MARKET_MONTHS` | Market-months with no report inside the market's active span (incomplete periods) | 91 | 0 | see analytics.v_market_reporting_coverage |
-| WARN | `COV_LOW_COVERAGE_LATEST_MONTH` | Markets reporting on < 50% of district trading days in the latest month | 20 | 0 | Dound (9.7%); Indapur(Bhigwan) (9.7%); Premium Krushi Utpanna Bazar, Nashik (9.7%); Bhor (9.7%); Junnar(Bhlhe) (9.7%); Nira(Saswad) (12.9%); Nira (16.1%); Junnar (19.4%); Dindori(Vani) (29.0%); Umrane (32.3%); Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan (35.5%); Srinivasapur (38.7%); Junnar(Alephata) (45.2%); Malharshree Khajgi Krushi Utpann Bajar, Chandanpuri Tal Malegaon, Nashik (45.2%); Shirur (45.2%) |
+| WARN | `COV_LOW_COVERAGE_LATEST_MONTH` | Markets reporting on < 50% of district trading days in the latest month | 20 | 0 | Junnar(Bhlhe) (9.7%); Premium Krushi Utpanna Bazar, Nashik (9.7%); Dound (9.7%); Indapur(Bhigwan) (9.7%); Bhor (9.7%); Nira(Saswad) (12.9%); Nira (16.1%); Junnar (19.4%); Dindori(Vani) (29.0%); Umrane (32.3%); Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan (35.5%); Srinivasapur (38.7%); Malharshree Khajgi Krushi Utpann Bajar, Chandanpuri Tal Malegaon, Nashik (45.2%); Nampur (45.2%); Junnar(Alephata) (45.2%) |
 | WARN | `COV_MARKETS_NEED_REVIEW` | Canonical markets with a possible (unmerged) rename pending human review | 20 | 0 | AGRICULTURE PRODUCE MARKET COMITEE CHANDWAD; Binny Mill (F&V), Bengaluru; Binny Mill (FF&V) Bengaluru; Chandvad; Chandwad; Malharshree Farmers Producer Co Ltd; Malharshree Khajgi Krushi Utpann Bajar, Chandanpuri Tal Malegaon, Nashik; Mulabagilu; Mulbagal; Perfect Krishi Market Yard; Perfect Krishi Market Yard Pvt Ltd, Dist Nashik; Pimpalgaon; Pimpalgaon Baswant; Premium Krushi Utpanna Bazar; Premium Krushi Utpanna Bazar, Nashik; Shivsiddha Govind Producer Company Limited Sanchal; Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krush Utpann Bajar, Samati-Nashik; Shivsiddha Govind Produc ... |
 
 ## Processing statistics of the latest successful load run
@@ -113,15 +114,14 @@ Generated 2026-11-24 13:43 by `scripts/run_quality.py`. Results are also stored 
 | step | metric | value |
 |---|---|---|
 | dimensions | dim_commodity_upserted | 148 |
-| dimensions | dim_date_inserted | 0 |
+| dimensions | dim_date_inserted | 730 |
 | dimensions | dim_grade_inserted | 8 |
 | dimensions | dim_market_inserted | 73 |
 | dimensions | dim_variety_inserted | 160 |
-| extract | files_loaded | 0 |
+| extract | files_loaded | 4 |
 | extract | files_seen | 4 |
-| extract | files_skipped_already_loaded | 4 |
-| extract | raw_rows_loaded | 0 |
-| extract | rebuild | 1 |
+| extract | files_skipped_already_loaded | 0 |
+| extract | raw_rows_loaded | 148,493 |
 | fact | already_in_warehouse_conflicting | 0 |
 | fact | already_in_warehouse_identical | 0 |
 | fact | rows_inserted | 143,980 |

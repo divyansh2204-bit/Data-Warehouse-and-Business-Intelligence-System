@@ -1,6 +1,6 @@
 # Raw data profile
 
-Generated 2026-11-24 13:43 by `scripts/profile_raw.py` from `data/raw/`.
+Generated 2026-11-24 13:57 by `scripts/profile_raw.py` from `data/raw/`.
 
 ## Files
 

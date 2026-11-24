@@ -1,4 +1,4 @@
-"""Analytical views and queries return the hand-computed values for the synthetic data."""
+"""Analytical views and queries return the expected values derived (in comments) from the synthetic data."""
 from decimal import Decimal
 
 import pytest
