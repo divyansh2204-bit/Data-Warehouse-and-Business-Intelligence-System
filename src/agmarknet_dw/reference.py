@@ -96,6 +96,7 @@ def overlap_evidence(work: pd.DataFrame, ka: tuple[str, str], kb: tuple[str, str
 
 def build_market_aliases(df: pd.DataFrame, existing: pd.DataFrame | None = None) -> pd.DataFrame:
     """df needs columns Market, District, State and a parsed `arrival_date`."""
+    df = df[df["Market"].map(normalise_text) != ""]
     work = pd.DataFrame({
         "raw_name": df["Market"].map(normalise_text),
         "district": df["District"].map(clean_place_name),
@@ -281,3 +282,30 @@ def load_commodity_reference(path: Path) -> pd.DataFrame:
     df["commodity_code"] = df["commodity_code"].astype(int)
     df["is_quintal_comparable"] = df["is_quintal_comparable"].str.lower().isin(["true", "1", "yes"])
     return df
+
+
+def build_all_references(raw_dir: Path, alias_path: Path, commodity_path: Path, grade_path: Path,
+                         cfg: dict) -> dict[str, int]:
+    """Read every raw file and (re)write the three reference CSVs, preserving manual rows."""
+    from .cleaning import parse_dates, parse_price
+    from .extract import read_all
+
+    df = read_all(Path(raw_dir), cfg["source"]["expected_columns"], cfg["source"]["file_glob"])
+    df["arrival_date"] = parse_dates(df["Arrival_Date"], cfg["source"]["date_format"])
+    df["modal_price"] = parse_price(df["Modal_Price"])
+    df = df[df["arrival_date"].notna()]
+
+    aliases = build_market_aliases(df, read_reference(alias_path))
+    Path(alias_path).parent.mkdir(parents=True, exist_ok=True)
+    aliases.to_csv(alias_path, index=False)
+    com = build_commodity_reference(df, read_reference(commodity_path))
+    com.to_csv(commodity_path, index=False)
+    grades = build_grade_reference(df["Grade"].map(normalise_text).replace("", "Unknown").unique().tolist())
+    grades.to_csv(grade_path, index=False)
+    return {
+        "alias_rows": len(aliases),
+        "canonical_markets": aliases.groupby(["district", "canonical_name"]).ngroups,
+        "needs_review_rows": int((aliases["review_flag"] == "needs_review").sum()),
+        "commodity_codes": len(com),
+        "grades": len(grades),
+    }

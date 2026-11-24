@@ -15,7 +15,7 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
 | 6 | Analytical SQL (≥15 queries) + reusable views | done |
 | 7 | Streamlit dashboard (5 pages) | done |
 | 8 | Power BI CSV export script + `docs/POWER_BI_SETUP.md` | export script done; guide in phase 10 |
-| 9 | Pytest suite (uses temporary test database) | pending |
+| 9 | Pytest suite (uses temporary test database) | done |
 | 10 | Documentation set (docs/*.md, README) | pending |
 | 11 | Final full run, tests, safety check, private GitHub repo + push | pending |
 
@@ -38,3 +38,7 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
   queries in `src/agmarknet_dw/dashboard_queries.py`. All 5 pages verified headlessly with streamlit AppTest (no exceptions).
   Screenshots skipped: headless Chrome captured only the loading skeleton.
 - Phase 8 (part): `scripts/export_powerbi.py` -> `exports/powerbi/*.csv` (26 objects, git-ignored).
+- Phase 9 done: 103 pytest tests (extract, cleaning, transformations, dim/fact loading, idempotency/incremental/rebuild/
+  rollback, RI + constraints, SQL calculations vs hand-computed values, DQ, dashboard queries + headless page runs, export).
+  Synthetic data (clearly labelled, tests only) in `tests/synthetic_data.py`. Test DBs `agmarknet_dw_test[_scratch]` are
+  created and dropped by fixtures.
