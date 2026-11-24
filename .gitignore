@@ -1,0 +1,29 @@
+# Secrets / env
+.env
+*.env.local
+
+# Raw data (never commit)
+data/raw/
+
+# Virtual env
+.venv/
+
+# Exports for Power BI (generated)
+exports/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
