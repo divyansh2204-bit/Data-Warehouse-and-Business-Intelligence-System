@@ -13,8 +13,8 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
 | 4 | Market alias mapping `data/reference/market_aliases.csv` + commodity standardisation + unit classification | done (generated; pipeline integration in phase 3) |
 | 5 | Data quality framework + generated report in `results/` | done |
 | 6 | Analytical SQL (≥15 queries) + reusable views | done |
-| 7 | Streamlit dashboard (5 pages) | pending |
-| 8 | Power BI CSV export script + `docs/POWER_BI_SETUP.md` | pending |
+| 7 | Streamlit dashboard (5 pages) | done |
+| 8 | Power BI CSV export script + `docs/POWER_BI_SETUP.md` | export script done; guide in phase 10 |
 | 9 | Pytest suite (uses temporary test database) | pending |
 | 10 | Documentation set (docs/*.md, README) | pending |
 | 11 | Final full run, tests, safety check, private GitHub repo + push | pending |
@@ -34,3 +34,7 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
   refresh consistency, coverage), `audit.row_disposition` (one outcome per raw row), `scripts/run_quality.py` ->
   `results/DATA_QUALITY_REPORT.md`. Latest: 51 pass / 6 warn / 0 fail. Raddish reclassified to Unverified unit
   (Pune markets report ~Rs 4-40, others per quintal).
+- Phase 7 done: `dashboards/app.py` + `dashboards/views/{overview,commodity,geography,volatility,data_quality}.py`,
+  queries in `src/agmarknet_dw/dashboard_queries.py`. All 5 pages verified headlessly with streamlit AppTest (no exceptions).
+  Screenshots skipped: headless Chrome captured only the loading skeleton.
+- Phase 8 (part): `scripts/export_powerbi.py` -> `exports/powerbi/*.csv` (26 objects, git-ignored).
