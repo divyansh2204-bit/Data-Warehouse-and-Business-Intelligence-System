@@ -1,0 +1,7 @@
+commodity_name,price_unit,matched_pairs,n_markets,avg_faq_modal,avg_non_faq_modal,avg_faq_premium_pct
+Wheat,Rs/quintal,275,12,2656.59,2327.21,14.9
+Maize,Rs/quintal,188,16,2339.21,2214.41,5.7
+Bajra(Pearl Millet/Cumbu),Rs/quintal,182,12,2923.32,2461.68,19.8
+Bengal Gram(Gram)(Whole),Rs/quintal,120,12,5913.11,5306.98,11.7
+Green Gram(Moong)(Whole),Rs/quintal,56,9,9954.13,7686.21,33.3
+Jowar(Sorghum),Rs/quintal,38,2,4403.92,3507.63,25.3

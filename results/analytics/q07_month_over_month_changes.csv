@@ -1,0 +1,21 @@
+commodity_name,price_unit,year_month,n_markets,prev_avg_modal_price,avg_modal_price,mom_change,mom_change_pct,direction
+Green Chilli,Rs/quintal,2026-10,14,3013.06,4590.42,1577.36,52.35,increase
+Peas Wet,Rs/quintal,2026-10,7,6343.52,9430.22,3086.7,48.66,increase
+Brinjal,Rs/quintal,2026-10,17,1893.71,2729.59,835.88,44.14,increase
+Chilly Capsicum,Rs/quintal,2026-10,13,2335.02,3229.53,894.51,38.31,increase
+Green Peas,Rs/quintal,2026-10,6,6687.14,8520.29,1833.15,27.41,increase
+Bhindi(Ladies Finger),Rs/quintal,2026-10,11,2570.2,3227.13,656.93,25.56,increase
+Ginger(Green),Rs/quintal,2026-10,10,9622.83,7218.07,-2404.76,-24.99,decrease
+Drumstick,Rs/quintal,2026-10,9,3388.66,4215.04,826.38,24.39,increase
+Arhar (Tur/Red Gram)(Whole),Rs/quintal,2026-10,7,6773.92,8160.48,1386.56,20.47,increase
+Cabbage,Rs/quintal,2026-10,16,888.49,725.83,-162.66,-18.31,decrease
+Beans,Rs/quintal,2026-10,16,3798.05,4455.05,657.0,17.3,increase
+Rice,Rs/quintal,2026-10,5,5332.8,6190.67,857.87,16.09,increase
+Raddish,Rs/quintal,2026-10,9,874.5,1001.74,127.24,14.55,increase
+Bengal Gram(Gram)(Whole),Rs/quintal,2026-10,14,6160.62,7028.59,867.97,14.09,increase
+Soyabean,Rs/quintal,2026-10,15,5986.55,6805.95,819.4,13.69,increase
+Cucumbar(Kheera),Rs/quintal,2026-10,16,1778.36,2016.44,238.08,13.39,increase
+Lime,Rs/quintal,2026-10,5,8250.19,7231.84,-1018.35,-12.34,decrease
+Bottle gourd,Rs/quintal,2026-10,13,1427.91,1599.49,171.58,12.02,increase
+Chikoos(Sapota),Rs/quintal,2026-10,6,3935.56,4388.54,452.98,11.51,increase
+Garlic,Rs/quintal,2026-10,8,13746.04,12381.75,-1364.29,-9.92,decrease

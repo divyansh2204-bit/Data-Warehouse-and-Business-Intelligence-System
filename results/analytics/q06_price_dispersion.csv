@@ -1,0 +1,16 @@
+commodity_name,price_unit,year_month,n_markets,mean_of_market_means,stddev_across_markets,cv_across_markets_pct,lowest_market_mean,highest_market_mean,max_min_ratio
+Raddish,Rs/quintal,2025-04,10,689.88,974.81,141.3,8.0,3062.5,382.81
+Raddish,Rs/quintal,2025-03,10,598.26,761.97,127.36,8.0,2355.88,294.49
+Raddish,Rs/quintal,2025-12,9,909.53,1132.7,124.54,8.0,3211.54,401.44
+Raddish,Rs/quintal,2026-10,9,750.24,906.43,120.82,7.5,2110.0,281.33
+Raddish,Rs/quintal,2025-07,9,977.22,1167.59,119.48,10.0,3356.67,335.67
+Raddish,Rs/quintal,2026-08,10,1132.85,1339.37,118.23,8.75,3500.0,400.0
+Mango,Rs/quintal,2025-07,6,1820.15,2140.83,117.62,325.0,5382.35,16.56
+Raddish,Rs/quintal,2025-02,12,563.15,639.08,113.48,8.0,2134.62,266.83
+Raddish,Rs/quintal,2025-01,12,984.12,1115.97,113.4,8.0,3500.0,437.5
+Raddish,Rs/quintal,2026-01,12,680.96,764.4,112.25,8.0,2440.91,305.11
+Raddish,Rs/quintal,2025-08,11,831.38,897.22,107.92,7.25,2306.25,318.1
+Raddish,Rs/quintal,2025-05,8,1014.45,1061.96,104.68,8.0,3075.0,384.38
+Raddish,Rs/quintal,2025-10,11,1005.14,1030.16,102.49,7.0,2635.71,376.53
+Raddish,Rs/quintal,2025-09,10,868.03,876.2,100.94,7.67,2447.06,319.04
+Raddish,Rs/quintal,2026-06,9,1163.56,1160.48,99.74,14.94,3268.18,218.75

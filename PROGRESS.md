@@ -12,7 +12,7 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
 | 3 | ETL pipeline: extract → staging → clean → standardise → dims → fact → RI checks → run stats; incremental + idempotent | done |
 | 4 | Market alias mapping `data/reference/market_aliases.csv` + commodity standardisation + unit classification | done (generated; pipeline integration in phase 3) |
 | 5 | Data quality framework + generated report in `results/` | pending |
-| 6 | Analytical SQL (≥15 queries) + reusable views | pending |
+| 6 | Analytical SQL (≥15 queries) + reusable views | done |
 | 7 | Streamlit dashboard (5 pages) | pending |
 | 8 | Power BI CSV export script + `docs/POWER_BI_SETUP.md` | pending |
 | 9 | Pytest suite (uses temporary test database) | pending |
@@ -28,3 +28,5 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
 - Phase 2 + 3 done: `sql/ddl/01-05`, `scripts/init_db.py`, `scripts/run_pipeline.py [--rebuild]`, modules `extract/cleaning/transform/loaders/pipeline`.
   Run 1: 148,493 raw -> 17 quarantined, 4,076 exact dups, 420 conflicts discarded (840 conflict rows logged), 143,980 fact rows; RI all 0.
   Re-run = `no_new_data` (files skipped by SHA-256); `--rebuild` reproduces 143,980 rows.
+- Phase 6 done: 21 views in `sql/ddl/06_analytics_views.sql` (schema `analytics`), 18 queries `sql/analytics/q01-q18`,
+  `scripts/run_analytics.py` -> `results/analytics/*.csv` + `results/ANALYTICS_RESULTS.md` (all marked NEEDS HUMAN VERIFICATION).

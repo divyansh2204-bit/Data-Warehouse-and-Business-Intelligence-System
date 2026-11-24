@@ -1,0 +1,54 @@
+commodity_name,price_unit,n_changes,n_markets,volatility_pct,mean_abs_change_pct
+Grapes,Rs/quintal,637,6,41.83,14.85
+Lime,Rs/quintal,1344,11,32.39,16.02
+Mango,Rs/quintal,581,11,31.82,19.89
+Knool Khol,Rs/quintal,972,9,31.17,20.03
+Capsicum,Rs/quintal,869,8,29.18,17.29
+Cabbage,Rs/quintal,4324,21,27.53,16.22
+Mango (Raw-Ripe),Rs/quintal,813,9,26.77,18.88
+Raddish,Rs/quintal,2246,17,26.65,15.6
+Brinjal,Rs/quintal,4347,26,26.33,17.78
+Seetapal,Rs/quintal,513,6,26.05,16.87
+Cauliflower,Rs/quintal,4141,19,25.4,16.51
+Cucumbar(Kheera),Rs/quintal,4396,23,24.89,16.07
+Chilly Capsicum,Rs/quintal,3357,16,24.8,15.82
+Bottle gourd,Rs/quintal,3544,19,24.64,16.52
+Beans,Rs/quintal,3673,22,24.0,15.8
+Green Chilli,Rs/quintal,3893,19,23.88,13.56
+Drumstick,Rs/quintal,1909,16,23.75,14.76
+Bitter gourd,Rs/quintal,3557,24,23.75,15.51
+Water Melon,Rs/quintal,875,8,23.74,14.0
+Ridgeguard(Tori),Rs/quintal,3432,18,23.72,15.63
+Beetroot,Rs/quintal,2506,16,23.63,15.1
+Chapparad Avare,Rs/quintal,541,7,23.59,14.71
+Little gourd(Kundru),Rs/quintal,1089,6,23.44,16.03
+Ginger(Green),Rs/quintal,2119,15,23.23,12.83
+Guava,Rs/quintal,940,5,23.06,12.96
+Tomato,Rs/quintal,4861,30,22.99,14.56
+Thondekai,Rs/quintal,502,7,22.91,14.98
+Guar,Rs/quintal,2770,13,22.09,13.24
+Carrot,Rs/quintal,3345,20,21.99,13.61
+Bhindi(Ladies Finger),Rs/quintal,3317,18,21.9,14.08
+Pomegranate,Rs/quintal,1495,16,21.68,10.74
+Sweet Pumpkin,Rs/quintal,906,8,21.13,12.03
+Pineapple,Rs/quintal,587,4,20.04,12.37
+Papaya,Rs/quintal,1467,9,18.92,10.27
+Chikoos(Sapota),Rs/quintal,1039,7,18.73,12.0
+Sweet Potato,Rs/quintal,651,10,18.66,11.5
+Garlic,Rs/quintal,1362,11,18.29,9.78
+Maize,Rs/quintal,2744,30,17.63,5.76
+Peas Wet,Rs/quintal,1528,9,17.62,11.31
+Orange,Rs/quintal,857,5,16.74,9.6
+Potato,Rs/quintal,3266,20,16.08,9.2
+Banana,Rs/quintal,1175,5,15.84,8.49
+Green Gram(Moong)(Whole),Rs/quintal,1008,13,15.74,7.9
+Onion,Rs/quintal,8546,51,14.98,8.73
+Jowar(Sorghum),Rs/quintal,838,17,14.59,7.46
+Green Peas,Rs/quintal,855,5,12.88,7.56
+Black Gram(Urd Beans)(Whole),Rs/quintal,670,11,12.77,5.58
+Apple,Rs/quintal,1014,5,11.74,6.58
+Arhar (Tur/Red Gram)(Whole),Rs/quintal,804,13,11.7,6.56
+Bajra(Pearl Millet/Cumbu),Rs/quintal,2044,17,11.44,7.33
+Bengal Gram(Gram)(Whole),Rs/quintal,1625,18,10.29,5.59
+Wheat,Rs/quintal,2428,22,5.98,3.54
+Soyabean,Rs/quintal,1323,18,5.3,2.53

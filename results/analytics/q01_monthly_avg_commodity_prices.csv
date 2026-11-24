@@ -1,0 +1,221 @@
+commodity_name,price_unit,year_month,n_observations,n_markets,avg_modal_price
+Beans,Rs/quintal,2025-01,176,15,3489.94
+Beans,Rs/quintal,2025-02,173,15,2951.76
+Beans,Rs/quintal,2025-03,141,15,3698.19
+Beans,Rs/quintal,2025-04,161,13,4583.32
+Beans,Rs/quintal,2025-05,119,13,6826.48
+Beans,Rs/quintal,2025-06,143,13,6614.37
+Beans,Rs/quintal,2025-07,164,12,5903.48
+Beans,Rs/quintal,2025-08,170,15,3744.32
+Beans,Rs/quintal,2025-09,199,16,3571.53
+Beans,Rs/quintal,2025-10,154,16,4056.46
+Beans,Rs/quintal,2025-11,135,16,4611.52
+Beans,Rs/quintal,2025-12,153,14,3517.97
+Beans,Rs/quintal,2026-01,148,15,2948.04
+Beans,Rs/quintal,2026-02,170,17,2869.81
+Beans,Rs/quintal,2026-03,208,15,3186.47
+Beans,Rs/quintal,2026-04,230,18,3964.83
+Beans,Rs/quintal,2026-05,201,17,6488.66
+Beans,Rs/quintal,2026-06,165,14,6576.55
+Beans,Rs/quintal,2026-07,187,15,5622.11
+Beans,Rs/quintal,2026-08,241,16,4478.22
+Beans,Rs/quintal,2026-09,210,16,3798.05
+Beans,Rs/quintal,2026-10,198,16,4455.05
+Bitter gourd,Rs/quintal,2025-01,162,14,3249.12
+Bitter gourd,Rs/quintal,2025-02,143,16,2815.05
+Bitter gourd,Rs/quintal,2025-03,163,17,2855.03
+Bitter gourd,Rs/quintal,2025-04,156,14,2836.35
+Bitter gourd,Rs/quintal,2025-05,180,15,3144.34
+Bitter gourd,Rs/quintal,2025-06,168,14,4183.48
+Bitter gourd,Rs/quintal,2025-07,167,13,3612.64
+Bitter gourd,Rs/quintal,2025-08,141,13,2409.79
+Bitter gourd,Rs/quintal,2025-09,172,15,2498.87
+Bitter gourd,Rs/quintal,2025-10,137,14,2514.72
+Bitter gourd,Rs/quintal,2025-11,124,14,3366.41
+Bitter gourd,Rs/quintal,2025-12,128,15,3516.33
+Bitter gourd,Rs/quintal,2026-01,126,13,3832.54
+Bitter gourd,Rs/quintal,2026-02,112,15,3546.68
+Bitter gourd,Rs/quintal,2026-03,178,17,2535.64
+Bitter gourd,Rs/quintal,2026-04,218,20,2335.53
+Bitter gourd,Rs/quintal,2026-05,188,19,2795.99
+Bitter gourd,Rs/quintal,2026-06,197,15,3540.47
+Bitter gourd,Rs/quintal,2026-07,214,17,3120.35
+Bitter gourd,Rs/quintal,2026-08,269,17,2873.85
+Bitter gourd,Rs/quintal,2026-09,195,15,2306.0
+Bitter gourd,Rs/quintal,2026-10,213,15,2452.77
+Bottle gourd,Rs/quintal,2025-01,170,15,1751.16
+Bottle gourd,Rs/quintal,2025-02,155,14,1370.23
+Bottle gourd,Rs/quintal,2025-03,163,13,1351.77
+Bottle gourd,Rs/quintal,2025-04,144,11,1660.51
+Bottle gourd,Rs/quintal,2025-05,169,12,1824.01
+Bottle gourd,Rs/quintal,2025-06,179,13,2149.64
+Bottle gourd,Rs/quintal,2025-07,167,13,2141.35
+Bottle gourd,Rs/quintal,2025-08,139,13,1653.42
+Bottle gourd,Rs/quintal,2025-09,185,14,1966.94
+Bottle gourd,Rs/quintal,2025-10,153,14,1974.67
+Bottle gourd,Rs/quintal,2025-11,142,12,2392.96
+Bottle gourd,Rs/quintal,2025-12,132,12,1792.35
+Bottle gourd,Rs/quintal,2026-01,145,13,1659.52
+Bottle gourd,Rs/quintal,2026-02,152,13,1827.48
+Bottle gourd,Rs/quintal,2026-03,147,13,1369.37
+Bottle gourd,Rs/quintal,2026-04,198,17,1499.85
+Bottle gourd,Rs/quintal,2026-05,179,16,1692.81
+Bottle gourd,Rs/quintal,2026-06,177,13,2016.75
+Bottle gourd,Rs/quintal,2026-07,208,14,1937.5
+Bottle gourd,Rs/quintal,2026-08,230,13,1866.87
+Bottle gourd,Rs/quintal,2026-09,173,13,1427.91
+Bottle gourd,Rs/quintal,2026-10,168,13,1599.49
+Brinjal,Rs/quintal,2025-01,202,18,2408.94
+Brinjal,Rs/quintal,2025-02,188,18,1910.59
+Brinjal,Rs/quintal,2025-03,204,18,1799.31
+Brinjal,Rs/quintal,2025-04,175,16,1906.89
+Brinjal,Rs/quintal,2025-05,203,16,2236.28
+Brinjal,Rs/quintal,2025-06,197,16,3554.06
+Brinjal,Rs/quintal,2025-07,209,16,3369.23
+Brinjal,Rs/quintal,2025-08,176,17,2111.48
+Brinjal,Rs/quintal,2025-09,219,18,2638.84
+Brinjal,Rs/quintal,2025-10,186,18,3234.01
+Brinjal,Rs/quintal,2025-11,156,15,3961.22
+Brinjal,Rs/quintal,2025-12,148,14,3811.99
+Brinjal,Rs/quintal,2026-01,175,18,2255.34
+Brinjal,Rs/quintal,2026-02,196,19,2334.67
+Brinjal,Rs/quintal,2026-03,230,19,1798.63
+Brinjal,Rs/quintal,2026-04,236,20,1637.39
+Brinjal,Rs/quintal,2026-05,254,22,2226.44
+Brinjal,Rs/quintal,2026-06,205,18,2573.91
+Brinjal,Rs/quintal,2026-07,227,18,2472.95
+Brinjal,Rs/quintal,2026-08,298,19,2520.19
+Brinjal,Rs/quintal,2026-09,233,17,1893.71
+Brinjal,Rs/quintal,2026-10,218,17,2729.59
+Cabbage,Rs/quintal,2025-01,209,17,696.1
+Cabbage,Rs/quintal,2025-02,181,16,579.4
+Cabbage,Rs/quintal,2025-03,188,17,565.13
+Cabbage,Rs/quintal,2025-04,200,15,553.09
+Cabbage,Rs/quintal,2025-05,204,17,776.06
+Cabbage,Rs/quintal,2025-06,199,16,1095.9
+Cabbage,Rs/quintal,2025-07,190,16,1094.21
+Cabbage,Rs/quintal,2025-08,178,16,790.76
+Cabbage,Rs/quintal,2025-09,207,17,826.93
+Cabbage,Rs/quintal,2025-10,173,18,1091.61
+Cabbage,Rs/quintal,2025-11,159,16,1316.16
+Cabbage,Rs/quintal,2025-12,170,15,1250.62
+Cabbage,Rs/quintal,2026-01,174,15,980.37
+Cabbage,Rs/quintal,2026-02,190,17,762.19
+Cabbage,Rs/quintal,2026-03,204,16,582.93
+Cabbage,Rs/quintal,2026-04,221,16,575.27
+Cabbage,Rs/quintal,2026-05,242,19,894.83
+Cabbage,Rs/quintal,2026-06,226,18,1460.0
+Cabbage,Rs/quintal,2026-07,236,17,1322.97
+Cabbage,Rs/quintal,2026-08,296,16,1152.12
+Cabbage,Rs/quintal,2026-09,221,16,888.49
+Cabbage,Rs/quintal,2026-10,212,16,725.83
+Cauliflower,Rs/quintal,2025-01,215,17,846.17
+Cauliflower,Rs/quintal,2025-02,174,17,862.98
+Cauliflower,Rs/quintal,2025-03,198,15,847.24
+Cauliflower,Rs/quintal,2025-04,186,15,1191.64
+Cauliflower,Rs/quintal,2025-05,199,17,1795.82
+Cauliflower,Rs/quintal,2025-06,182,15,1643.76
+Cauliflower,Rs/quintal,2025-07,197,16,1731.29
+Cauliflower,Rs/quintal,2025-08,172,15,1373.14
+Cauliflower,Rs/quintal,2025-09,191,16,1542.24
+Cauliflower,Rs/quintal,2025-10,173,16,1566.83
+Cauliflower,Rs/quintal,2025-11,154,15,2010.16
+Cauliflower,Rs/quintal,2025-12,143,15,1280.08
+Cauliflower,Rs/quintal,2026-01,171,17,1322.51
+Cauliflower,Rs/quintal,2026-02,183,18,1228.99
+Cauliflower,Rs/quintal,2026-03,217,17,1024.14
+Cauliflower,Rs/quintal,2026-04,237,17,1079.0
+Cauliflower,Rs/quintal,2026-05,233,17,1242.06
+Cauliflower,Rs/quintal,2026-06,211,17,1729.81
+Cauliflower,Rs/quintal,2026-07,218,16,1665.17
+Cauliflower,Rs/quintal,2026-08,266,15,1656.64
+Cauliflower,Rs/quintal,2026-09,195,15,1348.32
+Cauliflower,Rs/quintal,2026-10,192,15,1237.34
+Cucumbar(Kheera),Rs/quintal,2025-01,195,17,2016.05
+Cucumbar(Kheera),Rs/quintal,2025-02,195,17,1650.21
+Cucumbar(Kheera),Rs/quintal,2025-03,208,17,1627.16
+Cucumbar(Kheera),Rs/quintal,2025-04,185,17,1925.68
+Cucumbar(Kheera),Rs/quintal,2025-05,213,17,2125.82
+Cucumbar(Kheera),Rs/quintal,2025-06,205,18,2160.32
+Cucumbar(Kheera),Rs/quintal,2025-07,199,17,1855.9
+Cucumbar(Kheera),Rs/quintal,2025-08,197,18,1298.63
+Cucumbar(Kheera),Rs/quintal,2025-09,232,19,1311.96
+Cucumbar(Kheera),Rs/quintal,2025-10,186,18,1434.27
+Cucumbar(Kheera),Rs/quintal,2025-11,154,15,2257.24
+Cucumbar(Kheera),Rs/quintal,2025-12,171,16,1740.38
+Cucumbar(Kheera),Rs/quintal,2026-01,165,16,2250.52
+Cucumbar(Kheera),Rs/quintal,2026-02,183,19,1386.78
+Cucumbar(Kheera),Rs/quintal,2026-03,228,19,1180.13
+Cucumbar(Kheera),Rs/quintal,2026-04,226,20,1248.92
+Cucumbar(Kheera),Rs/quintal,2026-05,253,21,1852.0
+Cucumbar(Kheera),Rs/quintal,2026-06,214,18,2451.61
+Cucumbar(Kheera),Rs/quintal,2026-07,227,17,1795.46
+Cucumbar(Kheera),Rs/quintal,2026-08,311,17,1840.11
+Cucumbar(Kheera),Rs/quintal,2026-09,220,16,1778.36
+Cucumbar(Kheera),Rs/quintal,2026-10,219,16,2016.44
+Green Chilli,Rs/quintal,2025-01,197,16,4168.79
+Green Chilli,Rs/quintal,2025-02,167,15,3506.8
+Green Chilli,Rs/quintal,2025-03,165,16,4040.85
+Green Chilli,Rs/quintal,2025-04,165,14,3646.58
+Green Chilli,Rs/quintal,2025-05,159,14,3471.45
+Green Chilli,Rs/quintal,2025-06,179,14,3557.04
+Green Chilli,Rs/quintal,2025-07,182,14,5023.9
+Green Chilli,Rs/quintal,2025-08,147,14,4291.84
+Green Chilli,Rs/quintal,2025-09,158,16,3015.7
+Green Chilli,Rs/quintal,2025-10,151,15,3537.68
+Green Chilli,Rs/quintal,2025-11,145,15,3411.78
+Green Chilli,Rs/quintal,2025-12,148,15,3835.14
+Green Chilli,Rs/quintal,2026-01,177,15,4567.99
+Green Chilli,Rs/quintal,2026-02,170,17,5415.32
+Green Chilli,Rs/quintal,2026-03,211,16,4753.98
+Green Chilli,Rs/quintal,2026-04,235,17,3819.87
+Green Chilli,Rs/quintal,2026-05,207,17,3685.6
+Green Chilli,Rs/quintal,2026-06,201,14,4098.25
+Green Chilli,Rs/quintal,2026-07,233,15,3804.1
+Green Chilli,Rs/quintal,2026-08,257,15,3464.09
+Green Chilli,Rs/quintal,2026-09,207,14,3013.06
+Green Chilli,Rs/quintal,2026-10,190,14,4590.42
+Onion,Rs/quintal,2025-01,436,37,2245.13
+Onion,Rs/quintal,2025-02,377,36,2334.72
+Onion,Rs/quintal,2025-03,465,37,1628.96
+Onion,Rs/quintal,2025-04,424,37,1169.25
+Onion,Rs/quintal,2025-05,413,38,1101.42
+Onion,Rs/quintal,2025-06,412,38,1401.92
+Onion,Rs/quintal,2025-07,413,37,1351.31
+Onion,Rs/quintal,2025-08,358,37,1397.31
+Onion,Rs/quintal,2025-09,380,37,1186.15
+Onion,Rs/quintal,2025-10,310,38,1163.06
+Onion,Rs/quintal,2025-11,284,35,1246.1
+Onion,Rs/quintal,2025-12,483,32,1545.17
+Onion,Rs/quintal,2026-01,345,34,1404.2
+Onion,Rs/quintal,2026-02,354,35,1149.3
+Onion,Rs/quintal,2026-03,387,37,1040.6
+Onion,Rs/quintal,2026-04,556,42,970.04
+Onion,Rs/quintal,2026-05,537,43,1059.45
+Onion,Rs/quintal,2026-06,504,36,1524.72
+Onion,Rs/quintal,2026-07,541,37,1990.88
+Onion,Rs/quintal,2026-08,646,39,2724.03
+Onion,Rs/quintal,2026-09,462,38,3849.03
+Onion,Rs/quintal,2026-10,526,36,3568.16
+Tomato,Rs/quintal,2025-01,226,18,1047.08
+Tomato,Rs/quintal,2025-02,185,18,910.29
+Tomato,Rs/quintal,2025-03,204,18,901.89
+Tomato,Rs/quintal,2025-04,177,17,906.03
+Tomato,Rs/quintal,2025-05,209,20,1218.66
+Tomato,Rs/quintal,2025-06,240,19,1515.73
+Tomato,Rs/quintal,2025-07,222,16,1935.55
+Tomato,Rs/quintal,2025-08,180,18,2327.9
+Tomato,Rs/quintal,2025-09,215,18,1367.28
+Tomato,Rs/quintal,2025-10,183,20,1250.74
+Tomato,Rs/quintal,2025-11,148,18,1954.28
+Tomato,Rs/quintal,2025-12,191,19,2523.6
+Tomato,Rs/quintal,2026-01,207,19,1977.93
+Tomato,Rs/quintal,2026-02,233,19,1051.42
+Tomato,Rs/quintal,2026-03,275,17,1015.1
+Tomato,Rs/quintal,2026-04,290,22,1305.48
+Tomato,Rs/quintal,2026-05,314,23,2003.11
+Tomato,Rs/quintal,2026-06,266,21,2230.95
+Tomato,Rs/quintal,2026-07,268,19,1572.72
+Tomato,Rs/quintal,2026-08,337,19,1259.62
+Tomato,Rs/quintal,2026-09,238,18,1260.92
+Tomato,Rs/quintal,2026-10,266,18,1250.91

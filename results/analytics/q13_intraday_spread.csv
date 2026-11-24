@@ -1,0 +1,12 @@
+commodity_group,n_observations,n_commodities,avg_spread_pct_of_modal,median_spread_pct,pct_reports_with_zero_spread
+Fruits,16829,23,66.0,62.5,13.9
+Vegetables,88685,46,60.0,53.8,3.9
+Dry fruits & nuts,48,2,59.7,67.7,0.0
+Spices & condiments,2376,10,53.1,31.6,10.3
+Other,1,1,28.6,28.6,0.0
+Oilseeds,2589,10,19.4,14.7,11.7
+Pulses,7452,17,18.5,11.5,13.6
+Cereals & millets,11416,11,16.4,11.9,11.3
+Plantation crops,18,2,14.9,11.8,0.0
+Fibres,16,2,6.6,0.0,62.5
+Sugar & jaggery,546,2,6.3,3.6,8.8

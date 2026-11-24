@@ -1,0 +1,26 @@
+commodity_name,price_unit,avg_modal_prev_year,avg_modal_latest_year,yoy_change_pct,n_observations
+Onion,Rs/quintal,1508.12,1989.01,31.9,8846
+Tomato,Rs/quintal,1342.2,1489.75,11.0,4735
+Cucumbar(Kheera),Rs/quintal,1737.76,1773.07,2.0,4261
+Brinjal,Rs/quintal,2529.81,2242.17,-11.4,4231
+Cabbage,Rs/quintal,804.72,950.25,18.1,4151
+Cauliflower,Rs/quintal,1335.92,1360.14,1.8,4010
+Green Chilli,Rs/quintal,3844.25,4065.65,5.8,3758
+Beans,Rs/quintal,4426.62,4442.54,0.4,3558
+Bitter gourd,Rs/quintal,3035.22,2867.37,-5.5,3499
+Bottle gourd,Rs/quintal,1795.58,1702.18,-5.2,3401
+Ridgeguard(Tori),Rs/quintal,3281.18,2918.61,-11.0,3355
+Carrot,Rs/quintal,1941.96,2144.71,10.4,3304
+Potato,Rs/quintal,1575.37,1262.07,-19.9,3277
+Chilly Capsicum,Rs/quintal,3399.86,2939.85,-13.5,3243
+Bhindi(Ladies Finger),Rs/quintal,3400.96,3143.59,-7.6,3193
+Maize,Rs/quintal,2204.53,2243.77,1.8,3055
+Wheat,Rs/quintal,2702.11,2700.68,-0.1,2812
+Guar,Rs/quintal,6532.5,5307.61,-18.8,2631
+Beetroot,Rs/quintal,1659.09,1804.91,8.8,2449
+Bajra(Pearl Millet/Cumbu),Rs/quintal,2612.79,2651.09,1.5,2306
+Raddish,Rs/quintal,868.75,998.76,15.0,2220
+Ginger(Green),Rs/quintal,2948.51,6671.46,126.3,2097
+Bengal Gram(Gram)(Whole),Rs/quintal,5766.8,5756.75,-0.2,1985
+Drumstick,Rs/quintal,4360.04,4209.38,-3.5,1982
+Pomegranate,Rs/quintal,8621.04,9952.02,15.4,1499

@@ -1,0 +1,74 @@
+state,district,market_name,raw_name_count,needs_review,n_observations,n_commodities,reporting_days,first_report,last_report,pct_of_state_reports,rank_in_state
+Karnataka,Kolar,Bangarpet,2,False,5169,72,476,2025-01-01,2026-10-31,17.32,1
+Karnataka,Kolar,Kolar,2,False,4427,36,489,2025-01-01,2026-10-30,14.83,2
+Karnataka,Bengaluru,Bengaluru,1,False,3627,39,174,2026-04-01,2026-10-31,12.15,3
+Karnataka,Kolar,Chickkaballapura,2,False,3407,42,293,2025-01-01,2026-05-27,11.42,4
+Karnataka,Bengaluru,Binny Mill (FF&V) Bengaluru,1,True,3214,45,113,2026-06-01,2026-10-31,10.77,5
+Karnataka,Kolar,Chintamani,2,False,2819,45,382,2025-01-01,2026-05-27,9.45,6
+Karnataka,Kolar,Gowribidanoor,2,False,2728,43,256,2025-01-01,2026-05-27,9.14,7
+Karnataka,Bengaluru,"Binny Mill (F&V), Bengaluru",1,True,2374,44,83,2026-04-01,2026-07-21,7.95,8
+Karnataka,Kolar,Malur,2,False,728,53,376,2025-01-01,2026-10-31,2.44,9
+Karnataka,Kolar,Bhagepalli,1,False,551,28,139,2025-11-06,2026-05-27,1.85,10
+Karnataka,Kolar,Mulbagal,1,True,377,15,170,2026-04-03,2026-10-30,1.26,11
+Karnataka,Kolar,Srinivasapur,2,False,260,5,161,2025-01-01,2026-10-31,0.87,12
+Karnataka,Kolar,Mulabagilu,2,True,165,11,129,2025-01-02,2026-05-27,0.55,13
+Maharashtra,Pune,Pune,3,False,20987,79,650,2025-01-01,2026-10-31,18.39,1
+Maharashtra,Pune,Pune(Moshi),2,False,13111,56,550,2025-01-02,2026-10-31,11.49,2
+Maharashtra,Nashik,Nasik,3,False,11152,44,641,2025-01-01,2026-10-31,9.77,3
+Maharashtra,Pune,Pune(Manjri),2,False,9873,38,627,2025-01-01,2026-10-31,8.65,4
+Maharashtra,Pune,Khed(Chakan),2,False,6334,25,496,2025-01-01,2026-10-31,5.55,5
+Maharashtra,Pune,Pune(Khadiki),2,False,5992,32,526,2025-01-03,2026-10-31,5.25,6
+Maharashtra,Pune,Junnar(Narayangaon),2,False,5535,31,532,2025-01-01,2026-10-31,4.85,7
+Maharashtra,Pune,Manchar,3,False,5321,41,498,2025-01-01,2026-10-31,4.66,8
+Maharashtra,Pune,Junnar(Otur),2,False,4809,26,585,2025-01-01,2026-10-31,4.21,9
+Maharashtra,Pune,Pune(Pimpri),2,False,4452,31,655,2025-01-01,2026-10-31,3.9,10
+Maharashtra,Nashik,Lasalgaon,3,False,2181,17,447,2025-01-01,2026-10-31,1.91,11
+Maharashtra,Pune,Khed,3,False,2104,16,480,2025-01-01,2026-10-30,1.84,12
+Maharashtra,Nashik,Lasalgaon(Niphad),2,False,2102,22,515,2025-01-01,2026-10-31,1.84,13
+Maharashtra,Nashik,Malegaon,3,False,1863,16,378,2025-01-02,2026-10-31,1.63,14
+Maharashtra,Nashik,Nandgaon,3,False,1582,12,418,2025-01-01,2026-10-31,1.39,15
+Maharashtra,Nashik,Nashik(Devlali),2,False,1506,6,531,2025-01-01,2026-10-31,1.32,16
+Maharashtra,Nashik,Yeola,3,False,1497,12,377,2025-01-01,2026-10-31,1.31,17
+Maharashtra,Pune,Baramati,3,False,1350,16,302,2025-01-01,2026-10-31,1.18,18
+Maharashtra,Nashik,Manmad,3,False,1322,11,456,2025-01-01,2026-10-31,1.16,19
+Maharashtra,Nashik,Satana,3,False,1238,9,345,2025-01-09,2026-10-29,1.08,20
+Maharashtra,Nashik,Devala,3,False,1155,16,369,2025-01-01,2026-10-30,1.01,21
+Maharashtra,Nashik,Lasalgaon(Vinchur),2,False,874,5,447,2025-01-01,2026-10-30,0.77,22
+Maharashtra,Nashik,Sinner,3,False,826,17,349,2025-01-03,2026-10-30,0.72,23
+Maharashtra,Nashik,Chandvad,2,True,782,15,314,2025-01-01,2026-06-24,0.69,24
+Maharashtra,Pune,Shirur,3,False,728,15,229,2025-01-01,2026-10-29,0.64,25
+Maharashtra,Nashik,Pimpalgaon,2,True,599,3,407,2025-01-01,2026-06-17,0.52,26
+Maharashtra,Nashik,Ghoti,3,False,559,9,188,2025-01-08,2026-10-31,0.49,27
+Maharashtra,Nashik,Kalvan,3,False,417,7,305,2025-01-02,2026-10-30,0.37,28
+Maharashtra,Nashik,Pimpalgaon Baswant(Saykheda),2,False,380,1,367,2025-01-01,2026-10-30,0.33,29
+Maharashtra,Nashik,Pimpalgaon Baswant,2,True,291,3,166,2026-05-01,2026-10-31,0.25,30
+Maharashtra,Nashik,Nampur,3,False,287,3,233,2025-01-01,2026-10-31,0.25,31
+Maharashtra,Pune,Indapur,3,False,247,14,121,2025-03-06,2026-10-30,0.22,32
+Maharashtra,Pune,Junnar(Alephata),2,False,245,3,214,2025-01-03,2026-10-30,0.21,33
+Maharashtra,Nashik,AGRICULTURE PRODUCE MARKET COMITEE CHANDWAD,1,True,244,8,90,2026-05-02,2026-09-02,0.21,34
+Maharashtra,Pune,Dound,3,False,227,7,95,2025-01-02,2026-10-29,0.2,35
+Maharashtra,Nashik,Shivsiddha Govind Producer Company Limited Sanchal,2,True,206,6,162,2025-01-01,2026-05-13,0.18,36
+Maharashtra,Nashik,Dindori(Vani),2,False,193,1,193,2025-01-01,2026-10-29,0.17,37
+Maharashtra,Nashik,Umrane,3,False,174,1,169,2025-01-02,2026-10-30,0.15,38
+Maharashtra,Nashik,Dindori,3,False,142,2,141,2025-04-01,2026-09-28,0.12,39
+Maharashtra,Nashik,Premium Krushi Utpanna Bazar,2,True,130,10,57,2025-01-01,2026-05-12,0.11,40
+Maharashtra,Pune,Junnar,3,False,127,3,96,2025-01-09,2026-10-29,0.11,41
+Maharashtra,Nashik,Chandwad,1,True,122,8,55,2026-08-03,2026-10-31,0.11,42
+Maharashtra,Nashik,"Perfect Krishi Market Yard Pvt Ltd, Dist Nashik",1,True,91,1,91,2026-04-30,2026-10-30,0.08,43
+Maharashtra,Pune,Indapur(Bhigwan),2,False,88,12,13,2025-04-13,2026-10-25,0.08,44
+Maharashtra,Nashik,"Malharshree Khajgi Krushi Utpann Bajar, Chandanpuri Tal Malegaon, Nashik",1,True,87,2,77,2026-04-06,2026-10-30,0.08,45
+Maharashtra,Pune,Bhor,3,False,69,3,39,2025-01-25,2026-10-31,0.06,46
+Maharashtra,Nashik,"Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krush Utpann Bajar, Samati-Nashik",1,True,62,3,53,2026-04-02,2026-08-04,0.05,47
+Maharashtra,Pune,Nira(Saswad),2,False,58,6,23,2025-01-01,2026-10-28,0.05,48
+Maharashtra,Nashik,Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan,1,True,56,3,48,2026-07-02,2026-10-31,0.05,49
+Maharashtra,Nashik,"Premium Krushi Utpanna Bazar, Nashik",1,True,50,10,34,2026-04-15,2026-10-31,0.04,50
+Maharashtra,Pune,Indapur(Nimgaon Ketki),2,False,49,8,20,2025-01-15,2026-07-11,0.04,51
+Maharashtra,Pune,Junnar(Bhlhe),2,False,47,3,26,2025-01-27,2026-10-26,0.04,52
+Maharashtra,Nashik,"Shri Rameshwar Krushi Market, M.Nagar, Tal Deola, Dist Nashik",1,True,42,1,35,2026-04-16,2026-10-30,0.04,53
+Maharashtra,Nashik,Shree Rameshwar Krushi Market,2,True,41,1,34,2025-01-07,2026-05-07,0.04,54
+Maharashtra,Nashik,Malharshree Farmers Producer Co Ltd,2,True,41,2,39,2025-01-24,2026-05-07,0.04,54
+Maharashtra,Nashik,Mankamneshwar Farmar Producer CoLtd Sanchalit Mank,1,False,32,1,32,2025-04-04,2025-06-20,0.03,55
+Maharashtra,Pune,Nira,3,False,26,1,26,2025-06-27,2026-10-29,0.02,56
+Maharashtra,Nashik,Perfect Krishi Market Yard,2,True,18,1,18,2025-09-24,2026-05-13,0.02,57
+Maharashtra,Pune,Khed(Shel Pimpalgaon),1,False,6,5,2,2026-04-21,2026-06-14,0.01,58
+Maharashtra,Nashik,Suragana,1,False,5,1,5,2025-02-12,2025-03-27,0.0,59

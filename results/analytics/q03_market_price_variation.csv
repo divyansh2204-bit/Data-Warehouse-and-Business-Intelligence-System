@@ -1,0 +1,41 @@
+market_name,district,state,n_obs,avg_modal_price,within_market_cv_pct,cross_market_mean,deviation_from_mean_pct,price_rank
+Pimpalgaon Baswant,Nashik,Maharashtra,104,2805.94,42.4,1802.0,55.7,1
+Khed,Pune,Maharashtra,66,2510.61,31.0,1802.0,39.3,2
+Bangarpet,Kolar,Karnataka,213,2367.37,41.3,1802.0,31.4,3
+Manchar,Pune,Maharashtra,137,2121.61,46.9,1802.0,17.7,4
+Bengaluru,Bengaluru,Karnataka,416,2111.06,60.5,1802.0,17.2,5
+Junnar(Alephata),Pune,Maharashtra,132,2104.32,105.5,1802.0,16.8,6
+Dindori(Vani),Nashik,Maharashtra,193,2084.38,50.8,1802.0,15.7,7
+AGRICULTURE PRODUCE MARKET COMITEE CHANDWAD,Nashik,Maharashtra,67,2081.91,45.3,1802.0,15.5,8
+Dindori,Nashik,Maharashtra,134,2041.68,52.9,1802.0,13.3,9
+"Malharshree Khajgi Krushi Utpann Bajar, Chandanpuri Tal Malegaon, Nashik",Nashik,Maharashtra,58,2040.9,50.6,1802.0,13.3,10
+Chickkaballapura,Kolar,Karnataka,127,2026.77,31.6,1802.0,12.5,11
+Gowribidanoor,Kolar,Karnataka,127,1975.98,26.2,1802.0,9.7,12
+Junnar(Otur),Pune,Maharashtra,104,1964.9,47.3,1802.0,9.0,13
+Junnar,Pune,Maharashtra,73,1962.34,49.3,1802.0,8.9,14
+Umrane,Nashik,Maharashtra,174,1919.77,51.5,1802.0,6.5,15
+Chintamani,Kolar,Karnataka,91,1867.03,21.6,1802.0,3.6,16
+Lasalgaon,Nashik,Maharashtra,358,1861.15,51.3,1802.0,3.3,17
+Lasalgaon(Vinchur),Nashik,Maharashtra,367,1776.19,50.8,1802.0,-1.4,18
+Lasalgaon(Niphad),Nashik,Maharashtra,345,1775.24,50.7,1802.0,-1.5,19
+Khed(Chakan),Pune,Maharashtra,276,1763.59,48.3,1802.0,-2.1,20
+Kalvan,Nashik,Maharashtra,264,1738.78,59.0,1802.0,-3.5,21
+Pune(Pimpri),Pune,Maharashtra,376,1736.81,46.2,1802.0,-3.6,22
+Devala,Nashik,Maharashtra,287,1709.77,53.1,1802.0,-5.1,23
+Sinner,Nashik,Maharashtra,252,1707.43,55.3,1802.0,-5.2,24
+Nampur,Nashik,Maharashtra,243,1690.24,53.5,1802.0,-6.2,25
+Satana,Nashik,Maharashtra,224,1671.67,54.6,1802.0,-7.2,26
+Manmad,Nashik,Maharashtra,450,1671.17,55.3,1802.0,-7.3,27
+Pune(Manjri),Pune,Maharashtra,390,1640.77,56.6,1802.0,-8.9,28
+Yeola,Nashik,Maharashtra,284,1578.52,58.6,1802.0,-12.4,29
+Nasik,Nashik,Maharashtra,321,1577.4,58.1,1802.0,-12.5,30
+Nandgaon,Nashik,Maharashtra,240,1575.78,60.4,1802.0,-12.6,31
+Pimpalgaon Baswant(Saykheda),Nashik,Maharashtra,380,1559.88,52.9,1802.0,-13.4,32
+Shivsiddha Govind Producer Company Limited Sanchal,Nashik,Maharashtra,100,1526.21,23.2,1802.0,-15.3,33
+Pimpalgaon,Nashik,Maharashtra,311,1464.17,28.7,1802.0,-18.7,34
+Pune,Pune,Maharashtra,326,1444.94,62.2,1802.0,-19.8,35
+Indapur,Pune,Maharashtra,65,1423.85,54.1,1802.0,-21.0,36
+Junnar(Narayangaon),Pune,Maharashtra,253,1387.87,45.8,1802.0,-23.0,37
+Chandvad,Nashik,Maharashtra,259,1325.59,33.2,1802.0,-26.4,38
+Pune(Moshi),Pune,Maharashtra,333,1280.11,51.2,1802.0,-29.0,39
+Pune(Khadiki),Pune,Maharashtra,336,1206.25,28.4,1802.0,-33.1,40

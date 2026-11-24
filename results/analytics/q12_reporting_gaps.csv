@@ -1,0 +1,74 @@
+state,district,market_name,last_report_before_gap,first_report_after_gap,gap_days
+Maharashtra,Pune,Nira(Saswad),2025-01-22,2025-10-15,265
+Maharashtra,Nashik,Premium Krushi Utpanna Bazar,2025-01-06,2025-08-23,228
+Maharashtra,Pune,Indapur(Bhigwan),2025-09-21,2026-05-03,223
+Maharashtra,Pune,Indapur(Nimgaon Ketki),2025-03-03,2025-09-06,186
+Maharashtra,Nashik,Perfect Krishi Market Yard,2025-11-03,2026-04-29,176
+Maharashtra,Nashik,Premium Krushi Utpanna Bazar,2025-11-05,2026-04-15,160
+Maharashtra,Pune,Bhor,2025-11-01,2026-03-28,146
+Maharashtra,Pune,Nira(Saswad),2025-10-15,2026-03-11,146
+Maharashtra,Nashik,Dindori,2025-11-03,2026-03-24,140
+Maharashtra,Pune,Nira,2026-02-04,2026-06-16,131
+Maharashtra,Pune,Nira,2025-10-14,2026-02-04,112
+Karnataka,Kolar,Srinivasapur,2025-01-22,2025-05-11,108
+Maharashtra,Pune,Nira(Saswad),2026-03-11,2026-06-24,104
+Maharashtra,Pune,Indapur,2025-11-19,2026-02-27,99
+Maharashtra,Pune,Junnar(Bhlhe),2025-12-15,2026-03-23,97
+Maharashtra,Pune,Indapur(Bhigwan),2025-05-11,2025-08-10,90
+Maharashtra,Pune,Indapur(Bhigwan),2026-06-21,2026-09-20,90
+Maharashtra,Pune,Junnar(Bhlhe),2025-09-15,2025-12-15,90
+Maharashtra,Nashik,Malharshree Farmers Producer Co Ltd,2025-10-30,2026-01-28,89
+Maharashtra,Pune,Dound,2026-03-10,2026-06-07,88
+Maharashtra,Nashik,Shree Rameshwar Krushi Market,2025-10-03,2025-12-24,81
+Maharashtra,Pune,Nira,2025-06-27,2025-09-13,77
+Maharashtra,Nashik,Shivsiddha Govind Producer Company Limited Sanchal,2025-11-03,2026-01-20,77
+Maharashtra,Pune,Junnar(Bhlhe),2025-02-03,2025-04-21,76
+Karnataka,Kolar,Srinivasapur,2025-08-18,2025-11-03,76
+Maharashtra,Pune,Indapur(Nimgaon Ketki),2026-01-17,2026-03-28,69
+Maharashtra,Nashik,Ghoti,2025-10-28,2026-01-05,68
+Maharashtra,Pune,Indapur(Nimgaon Ketki),2026-03-28,2026-05-30,62
+Maharashtra,Nashik,Malharshree Farmers Producer Co Ltd,2025-01-24,2025-03-27,61
+Maharashtra,Nashik,Umrane,2026-01-22,2026-03-23,59
+Maharashtra,Nashik,"Shri Rameshwar Krushi Market, M.Nagar, Tal Deola, Dist Nashik",2026-05-07,2026-07-03,56
+Maharashtra,Nashik,"Premium Krushi Utpanna Bazar, Nashik",2026-05-21,2026-07-16,55
+Maharashtra,Pune,Khed(Shel Pimpalgaon),2026-04-21,2026-06-14,53
+Maharashtra,Nashik,Shree Rameshwar Krushi Market,2026-01-06,2026-02-27,51
+Karnataka,Kolar,Mulabagilu,2025-10-20,2025-12-09,49
+Maharashtra,Pune,Bhor,2025-05-03,2025-06-21,48
+Karnataka,Kolar,Srinivasapur,2026-08-29,2026-10-12,43
+Maharashtra,Pune,Indapur,2026-03-16,2026-04-27,41
+Maharashtra,Pune,Indapur,2026-05-22,2026-07-01,39
+Maharashtra,Nashik,"Premium Krushi Utpanna Bazar, Nashik",2026-09-15,2026-10-23,37
+Maharashtra,Nashik,Suragana,2025-02-12,2025-03-20,35
+Maharashtra,Nashik,Shree Rameshwar Krushi Market,2025-01-07,2025-02-11,34
+Maharashtra,Nashik,Ghoti,2025-01-10,2025-02-12,32
+Maharashtra,Nashik,Malharshree Farmers Producer Co Ltd,2025-04-07,2025-05-09,31
+Maharashtra,Pune,Junnar,2025-09-25,2025-10-26,30
+Maharashtra,Nashik,"Shri Rameshwar Krushi Market, M.Nagar, Tal Deola, Dist Nashik",2026-07-31,2026-08-31,30
+Maharashtra,Nashik,Ghoti,2025-08-12,2025-09-11,29
+Maharashtra,Pune,Manchar,2025-11-03,2025-12-03,29
+Maharashtra,Pune,Bhor,2025-10-04,2025-11-01,27
+Maharashtra,Nashik,Dindori(Vani),2025-11-03,2025-12-01,27
+Maharashtra,Pune,Junnar,2025-10-30,2025-11-27,27
+Maharashtra,Pune,Junnar,2026-04-23,2026-05-21,27
+Karnataka,Kolar,Mulabagilu,2025-02-17,2025-03-17,27
+Maharashtra,Pune,Shirur,2025-03-17,2025-04-14,27
+Karnataka,Kolar,Gowribidanoor,2025-02-28,2025-03-27,26
+Karnataka,Kolar,Mulabagilu,2025-04-09,2025-05-06,26
+Maharashtra,Nashik,Satana,2026-03-27,2026-04-23,26
+Maharashtra,Pune,Shirur,2025-11-12,2025-12-09,26
+Maharashtra,Pune,Shirur,2026-02-18,2026-03-17,26
+Maharashtra,Nashik,Nashik(Devlali),2025-11-05,2025-12-01,25
+Maharashtra,Pune,Dound,2026-09-10,2026-10-04,23
+Maharashtra,Nashik,"Shri Rameshwar Krushi Market, M.Nagar, Tal Deola, Dist Nashik",2026-07-03,2026-07-27,23
+Maharashtra,Nashik,Nampur,2025-11-04,2025-11-27,22
+Maharashtra,Nashik,Dindori(Vani),2026-01-17,2026-02-07,20
+Maharashtra,Pune,Dound,2025-12-04,2025-12-25,20
+Maharashtra,Pune,Junnar(Alephata),2025-09-26,2025-10-16,19
+Karnataka,Kolar,Gowribidanoor,2025-03-31,2025-04-18,17
+Maharashtra,Nashik,Umrane,2025-10-16,2025-11-03,17
+Karnataka,Kolar,Bhagepalli,2025-11-29,2025-12-16,16
+Maharashtra,Pune,Khed,2025-07-18,2025-08-04,16
+Karnataka,Kolar,Gowribidanoor,2025-11-17,2025-12-03,15
+Karnataka,Kolar,Kolar,2025-11-20,2025-12-06,15
+Maharashtra,Nashik,Umrane,2025-08-25,2025-09-10,15
