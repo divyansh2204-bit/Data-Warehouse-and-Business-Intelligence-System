@@ -81,7 +81,7 @@ commodity_code,canonical_name,name_variants,price_unit,unit_confidence,is_quinta
 158,White Pumpkin,White Pumpkin,Rs/quintal,assumed,True,Vegetables,157,1400.0,Agmarknet default unit (Rs/quintal),generated
 159,Cucumbar(Kheera),Cucumbar(Kheera),Rs/quintal,assumed,True,Vegetables,4724,1500.0,Agmarknet default unit (Rs/quintal),generated
 160,Ridgeguard(Tori),Ridgeguard(Tori),Rs/quintal,assumed,True,Vegetables,3706,2960.0,Agmarknet default unit (Rs/quintal),generated
-161,Raddish,Raddish,Rs/quintal,assumed,True,Vegetables,2436,700.0,Agmarknet default unit (Rs/quintal),generated
+161,Raddish,Raddish,Unverified,low,False,Vegetables,2436,700.0,"Mixed units by market: Pune-district markets report ~Rs 4-40 (likely per bunch/piece), others ~Rs 300-4,200 (per quintal)",generated
 162,Thondekai,Thondekai,Rs/quintal,assumed,True,Vegetables,571,2300.0,Agmarknet default unit (Rs/quintal),generated
 163,Duster Beans,Duster Beans,Rs/quintal,assumed,True,Vegetables,3,1950.0,Agmarknet default unit (Rs/quintal),generated
 164,Capsicum,Capsicum,Rs/quintal,assumed,True,Vegetables,939,2500.0,Agmarknet default unit (Rs/quintal),generated

@@ -2,11 +2,11 @@
 
 > **NEEDS HUMAN VERIFICATION.** These results were generated automatically by `scripts/run_analytics.py` and have not been checked by a person. All prices are unweighted averages of market price reports (not transaction-weighted).
 
-Generated 2026-11-24 13:40. Full results: `results/analytics/*.csv`.
+Generated 2026-11-24 13:43. Full results: `results/analytics/*.csv`.
 
 ## Q01 Monthly average modal price for the 10 most-reported Rs/quintal commodities.
 
-File: `sql/analytics/q01_monthly_avg_commodity_prices.sql` · rows: 220 · runtime: 110 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q01_monthly_avg_commodity_prices.sql` · rows: 220 · runtime: 107 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | year_month | n_observations | n_markets | avg_modal_price |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@ File: `sql/analytics/q01_monthly_avg_commodity_prices.sql` · rows: 220 · runti
 
 ## Q02 State-wise comparison: average modal price per state for commodities reported in BOTH
 
-File: `sql/analytics/q02_state_price_comparison.sql` · rows: 50 · runtime: 20 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q02_state_price_comparison.sql` · rows: 49 · runtime: 82 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | karnataka_avg_modal | maharashtra_avg_modal | karnataka_obs | maharashtra_obs | karnataka_vs_maharashtra_pct |
 |---|---|---|---|---|---|---|
@@ -39,12 +39,12 @@ File: `sql/analytics/q02_state_price_comparison.sql` · rows: 50 · runtime: 20 
 | Cabbage | Rs/quintal | 1148.22 | 1061.17 | 337 | 1096 | 8.2 |
 | Green Chilli | Rs/quintal | 3439.61 | 3860.05 | 332 | 963 | -10.9 |
 | Beetroot | Rs/quintal | 2193.54 | 2043.98 | 325 | 480 | 7.3 |
-| Raddish | Rs/quintal | 1433.44 | 859.85 | 355 | 319 | 66.7 |
 | Cucumbar(Kheera) | Rs/quintal | 1762.25 | 1990.97 | 302 | 1142 | -11.5 |
+| Ginger(Green) | Rs/quintal | 9141.81 | 7751.9 | 299 | 463 | 17.9 |
 
 ## Q03 Market-wise variation for Onion: each market's average modal price, its deviation from
 
-File: `sql/analytics/q03_market_price_variation.sql` · rows: 40 · runtime: 4 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q03_market_price_variation.sql` · rows: 40 · runtime: 14 ms · status: NEEDS HUMAN VERIFICATION
 
 | market_name | district | state | n_obs | avg_modal_price | within_market_cv_pct | cross_market_mean | deviation_from_mean_pct | price_rank |
 |---|---|---|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ File: `sql/analytics/q03_market_price_variation.sql` · rows: 40 · runtime: 4 m
 
 ## Q04 Price trend for key vegetables (Onion, Tomato, Potato): monthly mean and a 3-month
 
-File: `sql/analytics/q04_commodity_price_trend.sql` · rows: 66 · runtime: 12 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q04_commodity_price_trend.sql` · rows: 66 · runtime: 15 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | year_month | n_markets | avg_modal_price | moving_avg_3m | months_in_window |
 |---|---|---|---|---|---|---|
@@ -82,7 +82,7 @@ File: `sql/analytics/q04_commodity_price_trend.sql` · rows: 66 · runtime: 12 m
 
 ## Q05 Highest and lowest reported prices per commodity with market and date
 
-File: `sql/analytics/q05_highest_lowest_prices.sql` · rows: 20 · runtime: 122 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q05_highest_lowest_prices.sql` · rows: 20 · runtime: 151 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | highest_max_price | highest_market | highest_date | lowest_min_price | lowest_market | lowest_date |
 |---|---|---|---|---|---|---|---|
@@ -101,26 +101,26 @@ File: `sql/analytics/q05_highest_lowest_prices.sql` · rows: 20 · runtime: 122 
 
 ## Q06 Cross-market price dispersion: the 15 commodity-months with the highest coefficient of
 
-File: `sql/analytics/q06_price_dispersion.sql` · rows: 15 · runtime: 77 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q06_price_dispersion.sql` · rows: 15 · runtime: 82 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | year_month | n_markets | mean_of_market_means | stddev_across_markets | cv_across_markets_pct | lowest_market_mean | highest_market_mean | max_min_ratio |
 |---|---|---|---|---|---|---|---|---|---|
-| Raddish | Rs/quintal | 2025-04 | 10 | 689.88 | 974.81 | 141.3 | 8.0 | 3062.5 | 382.81 |
-| Raddish | Rs/quintal | 2025-03 | 10 | 598.26 | 761.97 | 127.36 | 8.0 | 2355.88 | 294.49 |
-| Raddish | Rs/quintal | 2025-12 | 9 | 909.53 | 1132.7 | 124.54 | 8.0 | 3211.54 | 401.44 |
-| Raddish | Rs/quintal | 2026-10 | 9 | 750.24 | 906.43 | 120.82 | 7.5 | 2110.0 | 281.33 |
-| Raddish | Rs/quintal | 2025-07 | 9 | 977.22 | 1167.59 | 119.48 | 10.0 | 3356.67 | 335.67 |
-| Raddish | Rs/quintal | 2026-08 | 10 | 1132.85 | 1339.37 | 118.23 | 8.75 | 3500.0 | 400.0 |
 | Mango | Rs/quintal | 2025-07 | 6 | 1820.15 | 2140.83 | 117.62 | 325.0 | 5382.35 | 16.56 |
-| Raddish | Rs/quintal | 2025-02 | 12 | 563.15 | 639.08 | 113.48 | 8.0 | 2134.62 | 266.83 |
-| Raddish | Rs/quintal | 2025-01 | 12 | 984.12 | 1115.97 | 113.4 | 8.0 | 3500.0 | 437.5 |
-| Raddish | Rs/quintal | 2026-01 | 12 | 680.96 | 764.4 | 112.25 | 8.0 | 2440.91 | 305.11 |
-| Raddish | Rs/quintal | 2025-08 | 11 | 831.38 | 897.22 | 107.92 | 7.25 | 2306.25 | 318.1 |
-| Raddish | Rs/quintal | 2025-05 | 8 | 1014.45 | 1061.96 | 104.68 | 8.0 | 3075.0 | 384.38 |
+| Mango | Rs/quintal | 2026-05 | 7 | 5806.02 | 5405.96 | 93.11 | 900.0 | 13823.53 | 15.36 |
+| Mango | Rs/quintal | 2026-07 | 7 | 2001.24 | 1841.87 | 92.04 | 377.06 | 5605.26 | 14.87 |
+| Cucumbar(Kheera) | Rs/quintal | 2025-01 | 17 | 1870.4 | 1354.16 | 72.4 | 500.0 | 6478.57 | 12.96 |
+| Water Melon | Rs/quintal | 2025-04 | 6 | 1084.24 | 784.54 | 72.36 | 541.67 | 2633.33 | 4.86 |
+| Mango | Rs/quintal | 2026-06 | 7 | 3977.15 | 2859.75 | 71.9 | 903.7 | 7642.86 | 8.46 |
+| Water Melon | Rs/quintal | 2025-03 | 5 | 1184.75 | 817.81 | 69.03 | 656.25 | 2635.0 | 4.02 |
+| Banana | Rs/quintal | 2026-10 | 5 | 2180.22 | 1484.77 | 68.1 | 1090.0 | 4694.44 | 4.31 |
+| Cucumbar(Kheera) | Rs/quintal | 2025-02 | 17 | 1547.66 | 1044.0 | 67.46 | 500.0 | 5235.29 | 10.47 |
+| Pomegranate | Rs/quintal | 2025-05 | 6 | 5587.33 | 3728.29 | 66.73 | 1025.0 | 12107.14 | 11.81 |
+| Maize | Rs/quintal | 2026-08 | 17 | 2934.68 | 1911.36 | 65.13 | 2250.0 | 10050.0 | 4.47 |
+| Lime | Rs/quintal | 2025-09 | 6 | 3891.8 | 2451.19 | 62.98 | 1535.71 | 8666.67 | 5.64 |
 
 ## Q07 Largest month-over-month changes in the latest month of data (commodities reported in
 
-File: `sql/analytics/q07_month_over_month_changes.sql` · rows: 20 · runtime: 89 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q07_month_over_month_changes.sql` · rows: 20 · runtime: 91 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | year_month | n_markets | prev_avg_modal_price | avg_modal_price | mom_change | mom_change_pct | direction |
 |---|---|---|---|---|---|---|---|---|
@@ -139,7 +139,7 @@ File: `sql/analytics/q07_month_over_month_changes.sql` · rows: 20 · runtime: 8
 
 ## Q08 Composition-adjusted ("like-for-like") month-over-month change versus the simple
 
-File: `sql/analytics/q08_like_for_like_mom.sql` · rows: 21 · runtime: 146 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q08_like_for_like_mom.sql` · rows: 21 · runtime: 148 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | year_month | markets_current_month | matched_markets | simple_mom_pct | like_for_like_mom_pct | composition_effect_pct_points |
 |---|---|---|---|---|---|---|
@@ -158,7 +158,7 @@ File: `sql/analytics/q08_like_for_like_mom.sql` · rows: 21 · runtime: 146 ms �
 
 ## Q09 Daily all-market Tomato price with 7-day and 30-day rolling averages for the last 60
 
-File: `sql/analytics/q09_rolling_averages.sql` · rows: 60 · runtime: 132 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q09_rolling_averages.sql` · rows: 60 · runtime: 134 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | full_date | n_markets | avg_modal_price | rolling_7d_avg | rolling_30d_avg | pct_vs_30d_avg |
 |---|---|---|---|---|---|---|---|
@@ -177,7 +177,7 @@ File: `sql/analytics/q09_rolling_averages.sql` · rows: 60 · runtime: 132 ms ·
 
 ## Q10 Seasonal pattern: calendar-month price index (100 = commodity's mean of monthly averages)
 
-File: `sql/analytics/q10_seasonal_patterns.sql` · rows: 8 · runtime: 28 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q10_seasonal_patterns.sql` · rows: 8 · runtime: 29 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | jan | feb | mar | apr | may | jun | jul | aug | sep | oct | nov | dec | min_years_per_month |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -192,7 +192,7 @@ File: `sql/analytics/q10_seasonal_patterns.sql` · rows: 8 · runtime: 28 ms · 
 
 ## Q11 Reporting coverage of each market over the last 3 months of data: reporting days versus
 
-File: `sql/analytics/q11_reporting_coverage.sql` · rows: 164 · runtime: 92 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q11_reporting_coverage.sql` · rows: 164 · runtime: 104 ms · status: NEEDS HUMAN VERIFICATION
 
 | state | district | market_name | year_month | reporting_days | days_in_month | district_trading_days | calendar_coverage_pct | trading_day_coverage_pct | commodities_reported |
 |---|---|---|---|---|---|---|---|---|---|
@@ -211,7 +211,7 @@ File: `sql/analytics/q11_reporting_coverage.sql` · rows: 164 · runtime: 92 ms 
 
 ## Q12 Longest reporting gaps (> 14 days without any report) per market.
 
-File: `sql/analytics/q12_reporting_gaps.sql` · rows: 73 · runtime: 19 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q12_reporting_gaps.sql` · rows: 73 · runtime: 21 ms · status: NEEDS HUMAN VERIFICATION
 
 | state | district | market_name | last_report_before_gap | first_report_after_gap | gap_days |
 |---|---|---|---|---|---|
@@ -230,12 +230,12 @@ File: `sql/analytics/q12_reporting_gaps.sql` · rows: 73 · runtime: 19 ms · st
 
 ## Q13 Within-report price spread (max - min) relative to the modal price, by commodity group
 
-File: `sql/analytics/q13_intraday_spread.sql` · rows: 11 · runtime: 65 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q13_intraday_spread.sql` · rows: 11 · runtime: 66 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_group | n_observations | n_commodities | avg_spread_pct_of_modal | median_spread_pct | pct_reports_with_zero_spread |
 |---|---|---|---|---|---|
 | Fruits | 16829 | 23 | 66.0 | 62.5 | 13.9 |
-| Vegetables | 88685 | 46 | 60.0 | 53.8 | 3.9 |
+| Vegetables | 86290 | 45 | 60.3 | 54.5 | 3.8 |
 | Dry fruits & nuts | 48 | 2 | 59.7 | 67.7 | 0.0 |
 | Spices & condiments | 2376 | 10 | 53.1 | 31.6 | 10.3 |
 | Other | 1 | 1 | 28.6 | 28.6 | 0.0 |
@@ -248,7 +248,7 @@ File: `sql/analytics/q13_intraday_spread.sql` · rows: 11 · runtime: 65 ms · s
 
 ## Q14 Grade premium: FAQ versus Non-FAQ modal price where both grades were reported for the
 
-File: `sql/analytics/q14_grade_premium.sql` · rows: 6 · runtime: 19 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q14_grade_premium.sql` · rows: 6 · runtime: 20 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | matched_pairs | n_markets | avg_faq_modal | avg_non_faq_modal | avg_faq_premium_pct |
 |---|---|---|---|---|---|---|
@@ -261,7 +261,7 @@ File: `sql/analytics/q14_grade_premium.sql` · rows: 6 · runtime: 19 ms · stat
 
 ## Q15 Year-over-year comparison on the same calendar months present in both years
 
-File: `sql/analytics/q15_year_over_year.sql` · rows: 25 · runtime: 42 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q15_year_over_year.sql` · rows: 25 · runtime: 46 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | avg_modal_prev_year | avg_modal_latest_year | yoy_change_pct | n_observations |
 |---|---|---|---|---|---|
@@ -280,7 +280,7 @@ File: `sql/analytics/q15_year_over_year.sql` · rows: 25 · runtime: 42 ms · st
 
 ## Q16 Market reporting activity: observations, commodities and reporting days per market.
 
-File: `sql/analytics/q16_market_report_activity.sql` · rows: 73 · runtime: 108 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q16_market_report_activity.sql` · rows: 73 · runtime: 110 ms · status: NEEDS HUMAN VERIFICATION
 
 | state | district | market_name | raw_name_count | needs_review | n_observations | n_commodities | reporting_days | first_report | last_report | pct_of_state_reports | rank_in_state |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -299,7 +299,7 @@ File: `sql/analytics/q16_market_report_activity.sql` · rows: 73 · runtime: 108
 
 ## Q17 Day-to-day price volatility: standard deviation of daily log changes of the modal price
 
-File: `sql/analytics/q17_price_volatility.sql` · rows: 53 · runtime: 283 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q17_price_volatility.sql` · rows: 52 · runtime: 292 ms · status: NEEDS HUMAN VERIFICATION
 
 | commodity_name | price_unit | n_changes | n_markets | volatility_pct | mean_abs_change_pct |
 |---|---|---|---|---|---|
@@ -310,15 +310,15 @@ File: `sql/analytics/q17_price_volatility.sql` · rows: 53 · runtime: 283 ms ·
 | Capsicum | Rs/quintal | 869 | 8 | 29.18 | 17.29 |
 | Cabbage | Rs/quintal | 4324 | 21 | 27.53 | 16.22 |
 | Mango (Raw-Ripe) | Rs/quintal | 813 | 9 | 26.77 | 18.88 |
-| Raddish | Rs/quintal | 2246 | 17 | 26.65 | 15.6 |
 | Brinjal | Rs/quintal | 4347 | 26 | 26.33 | 17.78 |
 | Seetapal | Rs/quintal | 513 | 6 | 26.05 | 16.87 |
 | Cauliflower | Rs/quintal | 4141 | 19 | 25.4 | 16.51 |
 | Cucumbar(Kheera) | Rs/quintal | 4396 | 23 | 24.89 | 16.07 |
+| Chilly Capsicum | Rs/quintal | 3357 | 16 | 24.8 | 15.82 |
 
 ## Q18 Monthly observation counts with change versus the previous month and markets active,
 
-File: `sql/analytics/q18_monthly_rowcount_changes.sql` · rows: 22 · runtime: 21 ms · status: NEEDS HUMAN VERIFICATION
+File: `sql/analytics/q18_monthly_rowcount_changes.sql` · rows: 22 · runtime: 31 ms · status: NEEDS HUMAN VERIFICATION
 
 | year_month | n_observations | prev_n_observations | observations_change_pct | reporting_markets | markets_in_active_span | commodities | reporting_days | flag |
 |---|---|---|---|---|---|---|---|---|

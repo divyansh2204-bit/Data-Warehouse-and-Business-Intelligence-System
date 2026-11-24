@@ -83,6 +83,7 @@ def run_pipeline(engine: Engine, raw_dir: Path | None = None, rebuild: bool = Fa
             if rebuild:
                 log.warning("Rebuild requested: clearing warehouse tables and reprocessing all raw rows")
                 L.truncate_warehouse(conn)
+                L.record_stats(conn, run_id, "extract", {"rebuild": 1})
                 raw = L.read_raw_for_processing(conn, None)
             elif summary.files_loaded:
                 raw = L.read_raw_for_processing(conn, run_id)

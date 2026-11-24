@@ -101,3 +101,13 @@ CREATE TABLE IF NOT EXISTS audit.dq_result (
     details         text,
     PRIMARY KEY (dq_run_id, check_id)
 );
+
+-- Outcome of every raw row (exactly one row per raw.market_price_raw row once processed).
+-- Enables exact source-to-warehouse reconciliation per file.
+CREATE TABLE IF NOT EXISTS audit.row_disposition (
+    raw_id       bigint PRIMARY KEY,
+    run_id       integer NOT NULL REFERENCES audit.etl_run (run_id),
+    disposition  text NOT NULL CHECK (disposition IN (
+                     'loaded', 'quarantined', 'exact_duplicate', 'conflict_discarded',
+                     'duplicate_of_existing', 'conflict_with_existing'))
+);

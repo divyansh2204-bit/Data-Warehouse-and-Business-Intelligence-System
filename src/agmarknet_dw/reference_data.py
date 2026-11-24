@@ -26,6 +26,7 @@ UNVERIFIED_UNIT_CODES = {
     138: "Coconut is commonly quoted per 1000 nuts",
     200: "Tender coconut is commonly quoted per 100 or 1000 nuts",
     125: "Single observation at Rs 7; unit unclear",
+    161: "Mixed units by market: Pune-district markets report ~Rs 4-40 (likely per bunch/piece), others ~Rs 300-4,200 (per quintal)",
 }
 
 COMMODITY_GROUPS: dict[int, str] = {

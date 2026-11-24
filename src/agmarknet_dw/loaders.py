@@ -299,6 +299,20 @@ def load_fact(conn: Connection, run_id: int) -> dict[str, int]:
         FROM tmp_keyed
         ON CONFLICT ON CONSTRAINT uq_fact_grain DO NOTHING"""), {"r": run_id}).rowcount
 
+    # Record the outcome of every staged raw row (used for source-to-warehouse reconciliation).
+    conn.execute(sa.text("""
+        INSERT INTO audit.row_disposition (raw_id, run_id, disposition)
+        SELECT s.raw_id, :r,
+               CASE WHEN s.dedup_status <> 'kept' THEN s.dedup_status
+                    WHEN f.raw_id IS NOT NULL THEN 'loaded'
+                    WHEN e.identical THEN 'duplicate_of_existing'
+                    ELSE 'conflict_with_existing' END
+        FROM staging.market_price_clean s
+        LEFT JOIN dw.fact_market_prices f ON f.raw_id = s.raw_id
+        LEFT JOIN tmp_existing e ON e.raw_id = s.raw_id
+        ON CONFLICT (raw_id) DO UPDATE SET run_id = EXCLUDED.run_id, disposition = EXCLUDED.disposition"""),
+        {"r": run_id})
+
     stats = {"rows_offered": n_kept, "rows_inserted": inserted,
              "already_in_warehouse_identical": identical, "already_in_warehouse_conflicting": conflicting}
     if inserted + identical + conflicting != n_kept:
@@ -324,7 +338,7 @@ def check_referential_integrity(conn: Connection) -> dict[str, int]:
     return {name: int(conn.execute(sa.text(sql)).scalar_one()) for name, sql in RI_CHECKS.items()}
 
 
-TRACKED_TABLES = ["raw.market_price_raw", "dw.fact_market_prices", "dw.dim_market", "dw.dim_commodity",
+TRACKED_TABLES = ["raw.market_price_raw", "audit.row_disposition", "dw.fact_market_prices", "dw.dim_market", "dw.dim_commodity",
                   "dw.dim_variety", "dw.dim_grade", "dw.dim_date", "audit.quarantine_rows", "audit.price_conflicts"]
 
 
@@ -342,4 +356,4 @@ def truncate_warehouse(conn: Connection) -> None:
     """For --rebuild: clear derived layers (raw rows and the source-file register are kept)."""
     conn.execute(sa.text("""TRUNCATE dw.fact_market_prices, dw.dim_market, dw.dim_commodity, dw.dim_variety,
                             dw.dim_grade, staging.market_price_clean, audit.quarantine_rows,
-                            audit.price_conflicts RESTART IDENTITY"""))
+                            audit.price_conflicts, audit.row_disposition RESTART IDENTITY"""))

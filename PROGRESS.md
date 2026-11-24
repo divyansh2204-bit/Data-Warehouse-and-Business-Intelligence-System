@@ -11,7 +11,7 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
 | 2 | Database `agmarknet_dw`: schemas (raw, ref, staging, dw, analytics, audit), DDL, star schema | done |
 | 3 | ETL pipeline: extract → staging → clean → standardise → dims → fact → RI checks → run stats; incremental + idempotent | done |
 | 4 | Market alias mapping `data/reference/market_aliases.csv` + commodity standardisation + unit classification | done (generated; pipeline integration in phase 3) |
-| 5 | Data quality framework + generated report in `results/` | pending |
+| 5 | Data quality framework + generated report in `results/` | done |
 | 6 | Analytical SQL (≥15 queries) + reusable views | done |
 | 7 | Streamlit dashboard (5 pages) | pending |
 | 8 | Power BI CSV export script + `docs/POWER_BI_SETUP.md` | pending |
@@ -30,3 +30,7 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
   Re-run = `no_new_data` (files skipped by SHA-256); `--rebuild` reproduces 143,980 rows.
 - Phase 6 done: 21 views in `sql/ddl/06_analytics_views.sql` (schema `analytics`), 18 queries `sql/analytics/q01-q18`,
   `scripts/run_analytics.py` -> `results/analytics/*.csv` + `results/ANALYTICS_RESULTS.md` (all marked NEEDS HUMAN VERIFICATION).
+- Phase 5 done: `src/agmarknet_dw/quality.py` (57 checks: uniqueness, nulls, validity, FK, reconciliation, row-count change,
+  refresh consistency, coverage), `audit.row_disposition` (one outcome per raw row), `scripts/run_quality.py` ->
+  `results/DATA_QUALITY_REPORT.md`. Latest: 51 pass / 6 warn / 0 fail. Raddish reclassified to Unverified unit
+  (Pune markets report ~Rs 4-40, others per quintal).

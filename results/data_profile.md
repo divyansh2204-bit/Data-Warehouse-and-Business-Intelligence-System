@@ -1,6 +1,6 @@
 # Raw data profile
 
-Generated 2026-11-24 13:32 by `scripts/profile_raw.py` from `data/raw/`.
+Generated 2026-11-24 13:43 by `scripts/profile_raw.py` from `data/raw/`.
 
 ## Files
 
@@ -145,8 +145,8 @@ Exact duplicates appear only once market names are normalised: the same report i
 | price_unit | codes | rows |
 |---|---|---|
 | Rs/head | 7 | 368 |
-| Rs/quintal | 126 | 134082 |
-| Unverified | 15 | 14043 |
+| Rs/quintal | 125 | 131646 |
+| Unverified | 16 | 16479 |
 
 Non-quintal / unverified commodities:
 
@@ -156,6 +156,7 @@ Non-quintal / unverified commodities:
 | 46 | Methi(Leaves) | Unverified | 800.0 | Leafy vegetable; very wide spread (Rs 2 to 7,000) suggests mixed units |
 | 125 | Hippe Seed | Unverified | 7.0 | Single observation at Rs 7; unit unclear |
 | 138 | Coconut | Unverified | 25000.0 | Coconut is commonly quoted per 1000 nuts |
+| 161 | Raddish | Unverified | 700.0 | Mixed units by market: Pune-district markets report ~Rs 4-40 (likely per bunch/piece), others ~Rs 300-4,200 (per quintal) |
 | 200 | Tender Coconut | Unverified | 4000.0 | Tender coconut is commonly quoted per 100 or 1000 nuts |
 | 212 | Cow | Rs/head | 35000.0 | Livestock: price per animal |
 | 213 | Ox | Rs/head | 30000.0 | Livestock: price per animal |
