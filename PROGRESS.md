@@ -8,8 +8,8 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
 |---|-------|--------|
 | 0 | Repo setup: git, `.gitignore`, `.venv` (Python 3.12), dependencies, config, PROGRESS.md | done |
 | 1 | Data profiling of `data/raw/*.csv`; confirm known issues; write profiling report | done |
-| 2 | Database `agmarknet_dw`: schemas (raw, staging, dw, analytics, audit), DDL, star schema | pending |
-| 3 | ETL pipeline: extract → staging → clean → standardise → dims → fact → RI checks → run stats; incremental + idempotent | pending |
+| 2 | Database `agmarknet_dw`: schemas (raw, ref, staging, dw, analytics, audit), DDL, star schema | done |
+| 3 | ETL pipeline: extract → staging → clean → standardise → dims → fact → RI checks → run stats; incremental + idempotent | done |
 | 4 | Market alias mapping `data/reference/market_aliases.csv` + commodity standardisation + unit classification | done (generated; pipeline integration in phase 3) |
 | 5 | Data quality framework + generated report in `results/` | pending |
 | 6 | Analytical SQL (≥15 queries) + reusable views | pending |
@@ -25,3 +25,6 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
   Findings: 148,493 rows; 0 bad dates; 171 raw market names -> 73 after whitespace/APMC normalisation; 19 codes with 2-3 spellings;
   8 grades; 4,076 exact duplicates only after market normalisation (renaming windows); 420 conflicting groups; 29 alias rows flagged
   needs_review (left unmerged; evidence of identical same-day prices recorded in notes); 7 livestock codes Rs/head, 15 unverified-unit codes.
+- Phase 2 + 3 done: `sql/ddl/01-05`, `scripts/init_db.py`, `scripts/run_pipeline.py [--rebuild]`, modules `extract/cleaning/transform/loaders/pipeline`.
+  Run 1: 148,493 raw -> 17 quarantined, 4,076 exact dups, 420 conflicts discarded (840 conflict rows logged), 143,980 fact rows; RI all 0.
+  Re-run = `no_new_data` (files skipped by SHA-256); `--rebuild` reproduces 143,980 rows.
