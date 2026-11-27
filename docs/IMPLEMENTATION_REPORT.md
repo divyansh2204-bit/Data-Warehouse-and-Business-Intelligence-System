@@ -85,6 +85,7 @@ has not been visually inspected through screenshots (see section 5).
 
 - **Repository folder:** the spec's section 1 names `data-warehouse-bi-system`, but the project was built
   in the existing workspace `agmarknet-price-warehouse-bi`, following section 15 ("Build the project around them").
+  The GitHub repository is now named Data-Warehouse-and-Business-Intelligence-System.
 - **Test databases:** tests create and drop `agmarknet_dw_test` and `agmarknet_dw_test_scratch` (new,
   project-owned databases, as section 11 asks for a test database). The production code refuses any other
   database name. `agmarknet` was never connected to or modified.
