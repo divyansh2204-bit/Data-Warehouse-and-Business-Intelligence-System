@@ -47,7 +47,7 @@ Tracks phase-by-phase status so a new session can resume. Spec: `docs/spec.md` (
   Clean end-to-end rerun from a freshly created `agmarknet_dw`: run 1 success (143,980 facts), run 2 no_new_data,
   DQ 52 pass / 6 warn / 0 fail (58 checks), 18 queries, 26 exports, 103 tests passed.
 - Phase 11 done: pre-push check `git ls-files | grep -Ei '(^|/)\.env$|data/raw|\.venv|exports/'` printed nothing;
-  no local paths/usernames in tracked files. Created PRIVATE repo `agmarknet-price-warehouse-bi` with `gh` and pushed `main`.
+  no local paths/usernames in tracked files. Created PRIVATE repo `Data-Warehouse-and-Business-Intelligence-System` with `gh` and pushed `main`.
 
 ## Next (for the project owner)
 1. Review the 29 `needs_review` rows in `data/reference/market_aliases.csv`; approve merges with `rule=manual`, then
