@@ -1,10 +1,15 @@
 # Power BI setup guide
 
-> **Status:** Power BI Desktop cannot run on the development Mac, so **no `.pbix` file exists in this
-> repository and none has been generated or tested.** This guide is a specification for building the
-> report on a Windows PC. The model, measures and layout mirror the working Streamlit dashboard
-> (`dashboards/`). The DAX below has not been executed in Power BI; validate each measure against the
-> reference values in [Validation](#7-validation-against-the-warehouse) before using the report.
+> **Status:** The report was built in Power BI Desktop on Windows from the CSV exports (Option B) and is
+> in [`docs/powerbi/agmarknet_bi.pbix`](powerbi/agmarknet_bi.pbix). All 45 measures were added as
+> specified, with two changes: **First/Last Report Date** use `MINX`/`MAXX` over
+> `RELATED(dim_date[full_date])`, and **DQ Pass/Warn/Fail** add `+ 0` so they show 0 instead of blank.
+> Validated headline values: 143,980 observations, 73 markets, 148 commodities, 58 DQ checks
+> (52 pass, 6 warn, 0 fail).
+>
+> **NEEDS HUMAN VERIFICATION:** the remaining [section 7](#7-validation-against-the-warehouse) checks
+> (Avg Modal Price, MoM Change %, Like-for-Like MoM %, Cross-Market CV %, Rolling 7D Avg Modal,
+> Seasonal Index) have not been compared against SQL.
 
 ## 1. Prerequisites
 

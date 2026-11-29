@@ -93,11 +93,28 @@ rows are logged while the existing row is kept. If new files add market spelling
 - **Duplicates:** exact duplicates are dropped. For conflicting duplicates the first occurrence (file
   load order, then row number) is kept and every conflicting row is logged in `audit.price_conflicts`.
 
-## Power BI
+## Power BI report
 
-Power BI Desktop does not run on macOS, so **no `.pbix` file is included or claimed**.
-`docs/POWER_BI_SETUP.md` gives step-by-step instructions for a Windows PC: a PostgreSQL or CSV
-connection, relationships, every DAX measure, and a page layout matching the Streamlit pages.
+The report is in [`docs/powerbi/agmarknet_bi.pbix`](docs/powerbi/agmarknet_bi.pbix). It was built from
+the CSV exports following [`docs/POWER_BI_SETUP.md`](docs/POWER_BI_SETUP.md). Opening the `.pbix`
+requires Power BI Desktop on Windows.
+
+- **Overview:** KPI cards, monthly observations and reporting markets by state, a market table, and
+  observations by commodity group.
+- **Commodity analysis:** monthly average modal price, daily price with 7-day and 30-day rolling
+  averages, like-for-like month-over-month %, and a seasonal index.
+- **Geographic analysis:** average modal price by state and district, and each market's premium
+  over the average of all markets.
+- **Price volatility:** cross-market price dispersion (CV %), average within-report price spread, and
+  a ranking of day-to-day price volatility.
+- **Data quality:** DQ check counts and results, reporting gaps, and trading-day coverage by market
+  and month.
+
+![Overview](docs/powerbi/p1_overview.png)
+![Commodity analysis](docs/powerbi/p2_commodity_analysis.png)
+![Geographic analysis](docs/powerbi/p3_geographic_analysis.png)
+![Price volatility](docs/powerbi/p4_price_volatility.png)
+![Data quality](docs/powerbi/p5_data_quality.png)
 
 ## Screenshots
 
