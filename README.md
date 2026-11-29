@@ -1,22 +1,31 @@
-# Agmarknet Price Warehouse & BI
+# Data Warehouse and Business Intelligence System
 
 An end-to-end **data warehouse and business intelligence system** for Agmarknet *variety-wise daily
 market prices* (data.gov.in). Raw CSV files move through a layered PostgreSQL warehouse:
 raw → staging → star schema → analytical views. The result feeds a five-page Streamlit dashboard
-and a Power BI–ready model. The project covers ingestion, cleaning, dimensional modelling, analytical SQL,
-data-quality testing and KPI design. It does not use an LLM.
+and a Power BI report. The project covers ingestion, cleaning, dimensional modelling, analytical SQL,
+data-quality testing and KPI design.
 
-```
-data/raw/*.csv ──► raw (text, as received) ──► staging (typed, cleaned, standardised)
-                                             ──► dw star schema ──► analytics views ──► Streamlit / Power BI
-                       audit: runs · per-row dispositions · quarantine · conflicts · DQ results
+The pipeline records load runs, row outcomes, quarantined records, duplicate conflicts and data-quality checks.
+
+```mermaid
+flowchart TD
+    R["Raw CSV files"] --> L["Raw warehouse layer"]
+    L --> S["Cleaned staging layer"]
+    S --> D["Dimensional star schema"]
+    D --> A["Analytical views"]
+    A --> U["Streamlit dashboard"]
+    A --> P["Power BI report"]
+    L -.-> Q["Audit records and quality checks"]
+    S -.-> Q
+    D -.-> Q
 ```
 
 ## What is in the warehouse
 
 Figures from the current load of the four source files (Nashik, Pune, Bengaluru and Kolar, 01/01/2025–31/10/2026):
 
-| | |
+| Metric | Recorded result |
 |---|---|
 | Source rows | 148,493 in 4 files |
 | Fact rows (price observations) | **143,980** |
@@ -37,6 +46,8 @@ Prerequisites: Python 3.12 (`python3.12`), PostgreSQL running on `localhost:5432
 and the source CSV files in `data/raw/`.
 
 ```bash
+git clone https://github.com/divyansh2204-bit/Data-Warehouse-and-Business-Intelligence-System.git
+cd Data-Warehouse-and-Business-Intelligence-System
 python3.12 -m venv .venv
 .venv/bin/pip install -r requirements.txt && .venv/bin/pip install -e .
 cp .env.example .env                      # set PGUSER to your macOS user name
@@ -74,9 +85,9 @@ rows are logged while the existing row is kept. If new files add market spelling
 | `data/reference/` | Reviewable mappings: market aliases, commodity names/units/groups, grades |
 | `data/raw/` | Source CSVs (git-ignored, not committed) |
 | `configs/pipeline.yaml` | Paths, source layout, cleaning and DQ thresholds |
-| `results/` | Generated profile, DQ report and analytical results (marked NEEDS HUMAN VERIFICATION) |
+| `results/` | Generated profile, DQ report and analytical results (pending independent review) |
 | `tests/` | 103 pytest tests; synthetic test data in `tests/synthetic_data.py` (tests only) |
-| `docs/` | Architecture, data model, ETL, KPIs, Power BI guide, explanation, interview prep, implementation report |
+| `docs/` | Architecture, data model, ETL, KPIs, Power BI guide, explanation and implementation report |
 
 ## Key design decisions
 
@@ -116,22 +127,12 @@ requires Power BI Desktop on Windows.
 ![Price volatility](docs/powerbi/p4_price_volatility.png)
 ![Data quality](docs/powerbi/p5_data_quality.png)
 
-## Screenshots
-
-This section covers the Streamlit dashboard only; the Power BI report screenshots are in the section
-above. No Streamlit screenshots are included. A headless Chrome capture only showed Streamlit's loading skeleton, because the app
-streams its content over a websocket after page load. Capturing reliable screenshots would need an
-interactive browser or extra tooling, so this step was skipped. All five pages are instead exercised
-automatically by `tests/test_dashboard.py` (Streamlit `AppTest`), which checks they render without errors.
-
 ## Verification status
 
-Analytical results in `results/` and the inferred units and commodity groups in `data/reference/` were
-generated automatically and are marked **NEEDS HUMAN VERIFICATION** until the project owner confirms them.
+Analytical results in `results/` and the inferred units and commodity groups in `data/reference/` are generated automatically and have not yet been independently validated. Automated data-quality checks are reported separately above.
 
 ## Documentation
 
 [Architecture](docs/ARCHITECTURE.md) · [Data model](docs/DATA_MODEL.md) · [ETL pipeline](docs/ETL_PIPELINE.md) ·
 [KPI definitions](docs/KPI_DEFINITIONS.md) · [Power BI setup](docs/POWER_BI_SETUP.md) ·
-[Project explanation](docs/PROJECT_EXPLANATION.md) · [Interview preparation](docs/INTERVIEW_PREPARATION.md) ·
-[Implementation report](docs/IMPLEMENTATION_REPORT.md) · [Progress log](PROGRESS.md)
+[Project explanation](docs/PROJECT_EXPLANATION.md) · [Implementation report](docs/IMPLEMENTATION_REPORT.md)
