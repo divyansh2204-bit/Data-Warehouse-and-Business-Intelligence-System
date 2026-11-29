@@ -28,7 +28,7 @@ Date: 2026-11-24. Spec: `docs/spec.md` (section 15 overrides sections 1–14).
 | Commodity names standardised by code | Done | `commodity_reference.csv`, `dim_commodity` |
 | Duplicates: drop exact, keep first conflict, log all; quarantine invalid prices | Done | `audit.price_conflicts`, `audit.quarantine_rows` |
 | Git commits per phase; `PROGRESS.md` | Done | `git log` |
-| `.pbix` | **Not created** (as required) | — |
+| `.pbix` | **Not created** (as required). Update 2026-11-29: the .pbix was later built on Windows; see docs/powerbi/ and docs/POWER_BI_SETUP.md. | — |
 
 ## 2. Verified results (clean end-to-end run on 2026-11-24)
 
@@ -102,6 +102,7 @@ has not been visually inspected through screenshots (see section 5).
 
 - **No `.pbix`.** Power BI Desktop is not available on macOS. The DAX in `POWER_BI_SETUP.md` has not been
   executed. Section 7 of that guide lists SQL reference values to validate against.
+  Update 2026-11-29: the .pbix was later built on Windows; see docs/powerbi/ and docs/POWER_BI_SETUP.md.
 - **Screenshots skipped.** Headless Chrome captured only Streamlit's loading skeleton, because content
   streams over a websocket after page load. Reliable capture would need an interactive browser session.
 - **NEEDS HUMAN VERIFICATION:** all analytical results in `results/` (`ANALYTICS_RESULTS.md`,

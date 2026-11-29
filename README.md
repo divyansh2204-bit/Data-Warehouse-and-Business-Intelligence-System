@@ -118,7 +118,8 @@ requires Power BI Desktop on Windows.
 
 ## Screenshots
 
-None are included. A headless Chrome capture only showed Streamlit's loading skeleton, because the app
+This section covers the Streamlit dashboard only; the Power BI report screenshots are in the section
+above. No Streamlit screenshots are included. A headless Chrome capture only showed Streamlit's loading skeleton, because the app
 streams its content over a websocket after page load. Capturing reliable screenshots would need an
 interactive browser or extra tooling, so this step was skipped. All five pages are instead exercised
 automatically by `tests/test_dashboard.py` (Streamlit `AppTest`), which checks they render without errors.

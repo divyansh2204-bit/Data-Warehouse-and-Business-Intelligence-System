@@ -80,5 +80,5 @@ corrects for that.
 - Only four districts are loaded. Adding the 2024 files (planned) needs only dropping them into `data/raw/`.
 - Seasonality uses at most two years per calendar month (one for Nov–Dec). It will become more reliable
   as history is added.
-- No `.pbix` exists. The Power BI report must be built on Windows following `POWER_BI_SETUP.md`.
+- The `.pbix` now exists in `docs/powerbi/`. It was built on Windows from the CSV exports following `POWER_BI_SETUP.md`.
 - A scheduler (cron or Airflow) and a hosted database would be next for production use.
