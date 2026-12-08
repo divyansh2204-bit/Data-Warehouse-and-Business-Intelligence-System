@@ -1,5 +1,10 @@
 # Data Warehouse and Business Intelligence System
 
+**[Open the live interactive demo](https://data-warehouse-and-business-intelligence-system.streamlit.app/)**
+
+The public Streamlit demo uses a fixed warehouse export from 28 November 2026, covering January 2025–October 2026. Explore commodity price trends, geographic comparisons, across-market price variation and saved data-quality results. It does not connect to a live PostgreSQL database or refresh automatically; it is separate from the Power BI report. Deployment code is on the [`free-streamlit-demo` branch](https://github.com/divyansh2204-bit/Data-Warehouse-and-Business-Intelligence-System/tree/free-streamlit-demo/cloud_demo).
+
+
 An end-to-end **data warehouse and business intelligence system** for Agmarknet *variety-wise daily
 market prices* (data.gov.in). Raw CSV files move through a layered PostgreSQL warehouse:
 raw → staging → star schema → analytical views. The result feeds a five-page Streamlit dashboard
